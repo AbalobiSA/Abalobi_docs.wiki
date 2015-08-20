@@ -18,5 +18,5 @@
     * Creating
     * Sharing
 * [[Data Management|Data-management]]
-    * [[Data Uploader|Data-management##inserting-data]]
+    * [[Data Uploader|Data-management#inserting-data]]
 
