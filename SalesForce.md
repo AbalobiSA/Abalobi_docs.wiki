@@ -17,6 +17,6 @@
 * Reports and Dashboards
     * Creating
     * Sharing
-* Data Management
-    * Data Uploader
+* [[Data Management|Data-management]]
+    * [[Data Uploader|Data-management##inserting-data]]
 
