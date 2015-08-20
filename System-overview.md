@@ -1,17 +1,20 @@
 The Abalobi data capturing and display is supported by several elements:
 
-# OpenDataKit  - [opendatakit.org](opendatakit.org)
+# OpenDataKit
+[opendatakit.org](opendatakit.org)
 To quote their site: Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions.
 
 We use ODK to:
 * Create forms for inputting survey data on mobile phones (via the ODK Collect app)
 * Store the data captured on a central server (ODK Aggregate, typically running on a free Google AppEngine)
 
-# Open[Fn] - [www.openfn.org](www.openfn.org)
+# Open[Fn]
+[www.openfn.org](www.openfn.org)
 Open[Fn] allows automatic transfer of data between different systems.
 We use Open[Fn] to map all our survey data into Salesforce.
 
-# SalesForce - [www.salesforce.com](www.salesforce.com)
+# SalesForce
+[www.salesforce.com](www.salesforce.com)
 SalesForce is actually built as for CRM (Customer Resource Management) - for sales teams needing to keep track of all their sales-leads and to track performance. 
 
 The reason why we are using it is:
