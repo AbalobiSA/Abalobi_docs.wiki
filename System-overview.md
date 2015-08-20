@@ -7,7 +7,7 @@ We use ODK to:
 * Create forms for inputting survey data on mobile phones (via the ODK Collect app)
 * Store the data captured on a central server (ODK Aggregate, typically running on a free Google AppEngine)
 
-# Open[Fn] (<www.openfn.org>)
+# Open[Fn] - <www.openfn.org>
 Open[Fn] allows automatic transfer of data between different systems.
 We use Open[Fn] to map all our survey data into Salesforce.
 
