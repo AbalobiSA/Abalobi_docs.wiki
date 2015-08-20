@@ -17,3 +17,6 @@
 * Reports and Dashboards
     * Creating
     * Sharing
+* Data Management
+    * Data Uploader
+
