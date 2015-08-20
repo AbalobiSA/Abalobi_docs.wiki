@@ -25,5 +25,6 @@ The reason why we are using it is:
 * It provides a **free enterprise licence for non-profits**, providing 10 full SalesForce licences, and discounted further licences. 
 * It provides built-in reporting and dashboard features for visualising data
 
-# SalesForce1 (mobile app for SalesForce) 
-This gives users access to report charts and data. We use it to feed reports from the fisher catch data right back to the fisher who is logging the data.
+# SalesForce1 
+This is a free mobile app for SalesForce. 
+It gives users access to report charts and data. We use it to feed reports from the fisher catch data right back to the fisher who is logging the data.
