@@ -14,7 +14,7 @@
     * Public groups
     * Manager roles
     * Tab visibility
-* Reports and Dashboards
+* [[Reports and Dashboards|Reports-and-Dashboards]]
     * Creating
     * Sharing
 * [[Data Management|Data-management]]
