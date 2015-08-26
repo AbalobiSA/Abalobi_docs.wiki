@@ -4,8 +4,10 @@ This site houses documentation for the **Abalobi** project - check out [www.abal
 
 
 ***
-**This wiki is still under construction - pages will be added and links provided as it progresses!**
-***
+# Contents
 
 * [[System overview|System-overview]]
 * [[SalesForce|SalesForce]]
+
+**This wiki is still under construction - pages will be added and links provided as it progresses!**
+***
