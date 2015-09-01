@@ -12,4 +12,6 @@ See the private wiki for info on sharing Reports
 * Click **Run Report** to ensure the report is refreshed with newest data
 * Click **Printable View**
 * Accept any warnings from Excel
-* Delete any headers / unnecessary info and print
+* Delete any headers / unnecessary info
+* Set **Page Setup** settings (Landscape/Portrait) for best display of data
+* **Print**
