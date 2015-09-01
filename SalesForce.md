@@ -15,8 +15,9 @@
     * Manager roles
     * Tab visibility
 * [[Reports and Dashboards|Reports-and-Dashboards]]
-    * Creating
-    * Sharing
+    * [[Creating|Reports-and-Dashboards#creating]]
+    * [[Sharing|Reports-and-Dashboards#sharing]]
+    * [[Printing|Reports-and-Dashboards#printing]]
 * [[Data Management|Data-management]]
     * [[Data Uploader|Data-management#inserting-data]]
 
