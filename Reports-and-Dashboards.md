@@ -13,6 +13,12 @@ See the private wiki for info on sharing Reports
 * Click **Printable View**
 * Select to **Open** the file in **Excel**
 * Ignore any "file corrupted" warnings from Excel - choose **Yes** to open the file
-* Delete any headers / unnecessary info
-* Set **Page Setup** settings (Landscape/Portrait) for best display of data
+* Prepare for printing:
+ * Delete any headers / unnecessary info / unnecessary blank lines
+ * You may want to **center** the alignment of some columns (e.g. catch_num, catch_weight)
+ * Set **Page Setup** settings 
+  * **Landscape** mode for best display of data
+  * (Optional) **Fit to 1 x 1 pages** (or 1 x 2 pages)
+  * Margins narrow to allow maximum display of info
+
 * **Print**
