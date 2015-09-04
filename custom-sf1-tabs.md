@@ -70,6 +70,6 @@ Check that:
   OR
 
   * (b) There is a Permission set (Setup -> Permission Sets) which has: 
-    * (i)  The custom tab marked as visible (Permission Sets -> click on permission set -> Object Settings -> click on desired tab -> Edit -> tick Visible
+    * (i)  The custom tab marked as visible (Permission Sets -> click on permission set -> Object Settings -> click on desired tab -> Edit -> tick Visible)
     * (ii) The user assigned to the Permission Set   (Permission Sets -> click on permission set -> Manage Assignments)
  
