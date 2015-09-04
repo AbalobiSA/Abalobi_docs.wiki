@@ -1,7 +1,12 @@
 # Creation
+...  To be completed ...
 
 # Controlling user-visibility (who sees what)
 User visibility is controlled at several levels:
+* Licence
+* User profiles
+* Permission sets
+
 ## Licence
 * Salesforce-licence: 
  * can see Dashboards tab
@@ -61,8 +66,10 @@ Check that:
 * The user has the correct Profile assigned to him/her (Setup -> Manage Users -> Users -> Edit user)
 * Either:
   * (a) The user Profile has the Custom Tab visibility set to **Default On** (Manage Users -> Profiles -> Edit profile -> Custom Tab Settings)
+
   OR
+
   * (b) There is a Permission set (Setup -> Permission Sets) which has: 
-   * (i)  The user 
-   * (ii) The user assigned to the Permission Set (Permission Sets -> Manage Assignments)
+    * (i)  The custom tab marked as visible (Permission Sets -> click on permission set -> Object Settings -> click on desired tab -> Edit -> tick Visible
+    * (ii) The user assigned to the Permission Set   (Permission Sets -> click on permission set -> Manage Assignments)
  
