@@ -19,5 +19,5 @@
     * [[Sharing|Reports-and-Dashboards#sharing]]
     * [[Printing|Reports-and-Dashboards#printing]]
 * [[Data Management|Data-management]]
-    * [[Data Uploader|Data-management#inserting-data]]
+    * [[Data Loader|Data-management#data-loader]]
 
