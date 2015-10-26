@@ -5,6 +5,10 @@ See the private wiki for info on creating Reports
 # Sharing
 See the private wiki for info on sharing Reports
 
+# Saving to pdf
+You can save a report to pdf through following the **Printing** instructions below, and using one of these methods:
+* In Excel (newer versions), use **Menu** -> **Save As** -> **PDF**
+* Install a pdf-printer such as Bullzip 
 
 # Printing
 * Open the **Reports** tab
