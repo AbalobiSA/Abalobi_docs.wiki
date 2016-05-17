@@ -6,7 +6,7 @@ Chrome UI used along with Excel to create and do basic customisation of forms.
 
 Also allows for testing of forms before loading to devices
 
-* [[Creating a new form|[ODK2-Creating-a-new-form]]
+* [[Creating a new form|ODK2 Creating-a-new-form]]
 
 # Survey
 ODK Survey replaces ODK Collect
