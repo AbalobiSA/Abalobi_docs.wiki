@@ -26,6 +26,26 @@ To reference your customized template, create a column in your XLSX survey sheet
 
 W.r.t. customizations, we would like to move away from JQueryMobile and toward Bootstrap. This would make page transitions ~1.5 seconds faster. This would also enable us to do a more nuanced re-rendering of the screens. No ETA on the change, but it is on our wish list.
 
+***
+
+###How to Define a custom layout using HTML
+[ Extracted from grid_screen example and custom_screen.template ]
+
+* The custom screen type enables you to define your own placement and layout of prompts. 
+* To use a custom screen, the prompts you want to display on that screen must be bracketed by a begin screen and an end screen row. 
+* On the begin screen row, define screen.screen_type to be custom and define screen.templatePath to be the relative path to a Handlebars template used as a basis for the screen contents. 
+* The template path is relative to the framework directory (i.e., if the template is in your form's directory, you would specify ../tables/tableid/forms/formid/yourtemplate.template).
+
+* We recommend you start with this template, found in **app/system/survey/templates/custom_screen.template**. 
+* Copy and rename this, then delete these descriptions and fill in your own content between the **YOUR CUSTOM CONTENT BEGINS HERE** and the **YOUR CUSTOM CONTENT ENDS HERE** lines (these two lines are Handlebars comment lines and do not appear in the rendered page).
+
+* Within that template (e.g., yourtemplate.template), your prompts are placed using div elements with a field-name attribute equal to your prompt's name. 
+ * I.e., to place a prompt named "myPromptName" include this in your template:
+
+`<div field-name="myPromptName">Other (default) content`
+`to be displayed if "myPromptName" is not visible<div>`
+
+* The default content is replaced with the prompt if the prompt is visible; otherwise, the default content is displayed.
 
 ***
 < Add more useful info/links here... >
