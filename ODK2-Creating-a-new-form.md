@@ -1,4 +1,10 @@
 [Current for rev200 of the tools as at 2016-05-17]
+
+***
+
+Note (from ODK site): We recommend unzipping and **creating a new ODK Application Designer directory for each new set of ODK Survey forms** and ODK Tables files that are not intended to be deployed as a cohesive unit. 
+
+***
 * Open the App Designer:
  * Open cmd window in /app-designer/ folder  (should have a shortcut)
  * Run:  grunt
