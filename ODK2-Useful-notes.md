@@ -1,3 +1,12 @@
+### Debugging your survey
+* The XLSXConverter should report most problems with your survey. 
+* If your survey generates a formDef.json without an error, but the form is not being rendered correctly, first **try stopping the grunt command** (Control-C should prompt to stop), and re-running it. 
+* Grunt can sometimes get overwhelmed with changes and stop working. After restarting, test your form.
+
+If there are other problems, the contents of the Javascript Console will be helpful to the ODK core team for debugging. 
+* Open the Javascript Console by clicking the icon with the three bars in the top right, select 'Tools' and then select Javascript Console. 
+* You can click-and-drag to select all of the debugging output, then copy it, save it to a file, and send the file as an attachment to the opendatakit@ list.
+
 ###Launch forms from Tables
 
 ODK Tables can present a custom home screen and access, search and/or present all collected data then launch ODK Survey for filling-out surveys or revising information.
