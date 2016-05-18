@@ -24,6 +24,10 @@ And [here](https://opendatakit.org/use/2_0_tools/active-distribution/odk-applica
 Repeat groups (ODK1.x) are now effected by creating a second form and linking to that from the main form.
 
 ***
+### Skipping "Add instance" page
+
+* Add an `initial` sheet to your xlsx
+* Add this code:
 
 ### Accessing loop variables
 * E.g. You have a multiple select with a number of fish species selected. 
