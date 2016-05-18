@@ -19,6 +19,7 @@ This is a brief summary of steps, details in the document link above:
 ***
 ### Repeat group example
 * Have a look at the `household` survey example that comes with the Application Designer
+
 ***
 
 ### Commenting out code (in Survey form)
