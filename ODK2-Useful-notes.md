@@ -17,6 +17,9 @@ This is a brief summary of steps, details in the document link above:
  * Structure you **branching logic** in the **control** sheet
 
 ***
+### Repeat group example
+* Have a look at the `household` survey example that comes with the Application Designer
+***
 
 ### Commenting out code (in Survey form)
 * If you **put 2 forward dash (“ // “) in the first column** to comment it out, it **won’t be used in the JSON file**
