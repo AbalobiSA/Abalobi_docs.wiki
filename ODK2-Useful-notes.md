@@ -19,7 +19,7 @@ This is a brief summary of steps, details in the document link above:
 ***
 ### Repeat groups
 * Have a look at the `household` survey example that comes with the Application Designer
-* More notes on repeat groups [[here]|ODK2-Repeat-Groups]]
+* More notes on repeat groups [[here|ODK2-Repeat-Groups]]
 
 ***
 
