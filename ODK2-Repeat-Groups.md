@@ -29,6 +29,15 @@ Repeat groups (ODK1.x) are now effected by creating a second form and linking to
 * Add an `initial` sheet to your xlsx
 * Add this code:
 
+    `clause`
+
+    `do section survey`
+
+    `goto _finalize`
+
+This skips the `finalize` screen where the user chooses to `ave as incomplete or finalized and instead saves as finalized.
+
+***
 ### Accessing loop variables
 * E.g. You have a multiple select with a number of fish species selected. 
 * You would like to iterate over the species and ask for the weight/number of each species caught
