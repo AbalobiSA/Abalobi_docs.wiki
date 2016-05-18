@@ -8,6 +8,15 @@ It includes:
 * Using queries (CSV or Ajax)
 
 ***
+### Using subforms
+This is a brief summary of steps, details in the document link above: 
+ * Insert a `do section name_of_my_control_sheet` at some point in your **survey sheet**
+ * **Create a worksheet** for your **control** subform **&** one sheet **for each subform**
+ * Create a **choice_list** in your choices worksheet **for each new sheet**
+ * Add an **entry in your settings sheet** for each new sheet
+ * Structure you b**ranching logic** in the **control** sheet
+
+***
 
 ### Commenting out code (in Survey form)
 * If you **put 2 forward dash (“ // “) in the first column** to comment it out, it **won’t be used in the JSON file**
