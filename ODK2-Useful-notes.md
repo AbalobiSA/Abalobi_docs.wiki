@@ -1,6 +1,17 @@
 ### Community notes/hints for ODK
 See [[this Google doc|https://docs.google.com/document/d/1yZK-rth1298T5Xlje5uVNoQOn_QeUXSWEo3lIiOu-9I/edit#]]
 
+It includes:
+* Using subforms (under: User_branch for form flow control)
+* Troubleshooting/common errors
+* Calculate: Use of Javascript library functions
+* Using queries (CSV or Ajax)
+
+### Commenting out code (in Survey form)
+* If you **put 2 forward dash (“ // “) in the first column** to comment it out, it **won’t be used in the JSON file**
+* You can try to spot errors this way while debugging or trying out different version of a prompt
+* This doens't work if you make the “comments” column the first column in your sheet
+
 ### Debugging your survey
 * The XLSXConverter should report most problems with your survey. 
 * If your survey generates a formDef.json without an error, but the form is not being rendered correctly, first **try stopping the grunt command** (Control-C should prompt to stop), and re-running it. 
