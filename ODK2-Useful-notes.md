@@ -7,10 +7,14 @@ It includes:
 * Calculate: Use of Javascript library functions
 * Using queries (CSV or Ajax)
 
+***
+
 ### Commenting out code (in Survey form)
 * If you **put 2 forward dash (“ // “) in the first column** to comment it out, it **won’t be used in the JSON file**
 * You can try to spot errors this way while debugging or trying out different version of a prompt
 * This doens't work if you make the “comments” column the first column in your sheet
+
+***
 
 ### Debugging your survey
 * The XLSXConverter should report most problems with your survey. 
@@ -20,6 +24,8 @@ It includes:
 If there are other problems, the contents of the Javascript Console will be helpful to the ODK core team for debugging. 
 * Open the Javascript Console by clicking the icon with the three bars in the top right, select 'Tools' and then select Javascript Console. 
 * You can click-and-drag to select all of the debugging output, then copy it, save it to a file, and send the file as an attachment to the opendatakit@ list.
+
+***
 
 ###Launch forms from Tables
 
