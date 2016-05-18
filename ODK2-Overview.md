@@ -21,7 +21,7 @@ ODK Survey replaces ODK Collect
 * Tables allows displaying of data already captured/submitted
 * Can present data in different ways, customisable (graphs, maps, tables etc.)
 
-* [[Creating a custom view|ODK2-Tables-%7C-Creating-a-new-view]]
+* [[Creating a custom view|ODK2-Tables-xx-Creating-a-new-view]]
 
 # Services
 Handles the syncing in the background between devices and Aggregate
