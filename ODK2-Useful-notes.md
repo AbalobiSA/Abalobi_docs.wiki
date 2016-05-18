@@ -12,9 +12,9 @@ It includes:
 This is a brief summary of steps, details in the document link above: 
  * Insert a `do section name_of_my_control_sheet` at some point in your **survey sheet**
  * **Create a worksheet** for your **control** subform **&** one sheet **for each subform**
- * Create a **choice_list** in your choices worksheet **for each new sheet**
+ * Create a **choice_list** in your choices worksheet **for each new sheet** and one **exitpath** (e.g. "Continue" or "Return to previous menu")
  * Add an **entry in your settings sheet** for each new sheet
- * Structure you b**ranching logic** in the **control** sheet
+ * Structure you **branching logic** in the **control** sheet
 
 ***
 
