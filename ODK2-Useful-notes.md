@@ -1,3 +1,6 @@
+### Community notes/hints for ODK
+See [[this Google doc|https://docs.google.com/document/d/1yZK-rth1298T5Xlje5uVNoQOn_QeUXSWEo3lIiOu-9I/edit#]]
+
 ### Debugging your survey
 * The XLSXConverter should report most problems with your survey. 
 * If your survey generates a formDef.json without an error, but the form is not being rendered correctly, first **try stopping the grunt command** (Control-C should prompt to stop), and re-running it. 
