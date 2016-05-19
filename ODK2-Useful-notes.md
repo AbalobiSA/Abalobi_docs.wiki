@@ -36,7 +36,9 @@ This is a brief summary of steps, details in the document link above:
 * Grunt can sometimes get overwhelmed with changes and stop working. After restarting, test your form.
 
 If there are other problems, the contents of the Javascript Console will be helpful to the ODK core team for debugging. 
-* Open the Javascript Console by clicking the icon with the three bars in the top right, select 'Tools' and then select Javascript Console. 
+* Open the Javascript Console by clicking the icon with the three bars in the top right, select 'More Tools' -> 'Developer Tools' (Ctrl+Shift+I) and then select the Console Tab.
+* Right-click and 'Clear Console' to test for errors on a specific action. 
+* Click the Filter icon and select Errors to just show errors 
 * You can click-and-drag to select all of the debugging output, then copy it, save it to a file, and send the file as an attachment to the opendatakit@ list.
 
 ***
