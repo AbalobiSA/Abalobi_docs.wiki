@@ -2,7 +2,7 @@ Heroku is a Systems platform that we use to run certain tools in the Abalobi sof
 
 Currently, we are running three Heroku "Dynos" or jobs:
 - [Abalobi Monitor Analytics]()
-- [Abalobi Data Validation](https://abalobi-data-validation.herokuapp.com/)
+- [Abalobi Data Validation](https://dashboard.heroku.com/apps/abalobi-data-validation)
 - [Abalobi Co-Op Link]()
 
 ### Useful information
