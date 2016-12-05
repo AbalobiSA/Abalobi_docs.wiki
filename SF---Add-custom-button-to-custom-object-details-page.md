@@ -29,4 +29,5 @@ Save.
 
 Add button to the object layout.
 
-
+If your class sends information to an external URL (e.g. OpenFn), Add the URL to:
+Setup -> Security Controls -> Remote Site Settings
