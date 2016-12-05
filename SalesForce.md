@@ -10,6 +10,7 @@
     * Linking objects – M-D and Lookup (and ripple-effect of delete)
     * Field types used
     * Function fields
+    * [[Add custom button to custom object details page|SF---Add-custom-button-to-custom-object-details-page]]
 * Data access / user rights
     * Public groups
     * Manager roles
