@@ -10,8 +10,7 @@ Repeat for all users before going on to next step
 
 2) Export list of registrations 
 ==================================
-https://workbench.developerforce.com/query.php
-Use SF Workbench or DataLoader to export the new registrations:    
+Use [SF Workbench](https://workbench.developerforce.com/query.php) or DataLoader to export the new registrations:    
 (set the date as needed)
 ```
 SELECT AA_assigned_username__c, AA_assigned_abalobi_id__c, password__c,home_community__c FROM Ablb_Registration__c WHERE CreatedDate > 2017-01-17T00:01:01+02:00
