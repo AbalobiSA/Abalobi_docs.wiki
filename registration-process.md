@@ -1,7 +1,7 @@
 1) Create SF users  
 ==================
 
-1. Open Ablb_Registrations page
+1. [Open Ablb_Registrations page](https://eu5.salesforce.com/a0l/o)
 2. Click on the new Registration entry you want to action
 3. Click on the button "Create New User". Ensure that the output shows successful user creation. Note any errors (e.g. boat or pwd problems)
 
@@ -31,13 +31,13 @@ Save as newusers.csv
 
 3)Update ODK form with new users: 
 ==================================
-  Run "Download Fisher Forms" from the Abalobi Dashboard
-  Extract the zip file - should have a form xml and a zip.  Check that List_Fishers.csv has some new fishers added. (Managers/Assistants won't show here)
+- Run "Download Fisher Forms" from the [Abalobi Dashboard](https://abalobi-fisher.appspot.com/Aggregate.html#management/forms///)	
+- Extract the zip file - should have a form xml and a zip.  Check that List_Fishers.csv has some new fishers added. (Managers/Assistants won't show here)
   
-  Log in to: 
+Log in to: 
 https://abalobi-fisher.appspot.com/Aggregate.html#management/forms///
 
- (Avoid going directly to the Submissions tab (https://abalobi-fisher.appspot.com/Aggregate.html) as it chows our free quota <datastore-read operations>)
+> (Avoid going directly to the Submissions tab (https://abalobi-fisher.appspot.com/Aggregate.html) as it chows our free quota <datastore-read operations>)
   
 ```  
 Click "Add New Form"
@@ -50,7 +50,7 @@ Once done, go back to the Forms List, click on the Title of the form and search 
 4) Add new users to ODK Aggregate  
 ==================================
 (if not already logged in) Log in to: 
-https://abalobi-fisher.appspot.com/Aggregate.html#admin/permission///
+[Abalobi ODK Permissions](https://abalobi-fisher.appspot.com/Aggregate.html#admin/permission///)
  
  Click "DOWNLOAD current UsersAndCapabilities.csv". Save file locally.
  Make a copy of the file new_UsersAndCapabilities.csv
