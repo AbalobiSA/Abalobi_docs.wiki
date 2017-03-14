@@ -29,7 +29,7 @@ Delete any rows that don't need to be processed (duplicates or already processed
 Save as newusers.csv
       
 
-3)Update ODK form with new users: 
+3 - Update ODK form with new users: 
 ==================================
 - Run "Download Fisher Forms" from the [Abalobi Dashboard](http://serene-badlands-18143.herokuapp.com)	
 - Extract the zip file - should have a form xml and a zip.  Check that List_Fishers.csv has some new fishers added. (Managers/Assistants won't show here)
@@ -47,7 +47,7 @@ Click Upload Form. This may take a while.
 ```
 Once done, go back to the Forms List, click on the Title of the form and search for the second "version" string - check that it is as expected (starts with today's date)
   
-4) Add new users to ODK Aggregate  
+4 - Add new users to ODK Aggregate  
 ==================================
 (if not already logged in) Log in to: 
 [Abalobi ODK Permissions](https://abalobi-fisher.appspot.com/Aggregate.html#admin/permission///)
@@ -67,7 +67,7 @@ Once done, go back to the Forms List, click on the Title of the form and search 
 
  
  
-5) Set ODK passwords
+5 - Set ODK passwords
 ==================================
 	MANUALLY:
 	---------
@@ -83,7 +83,7 @@ Once done, go back to the Forms List, click on the Title of the form and search 
 		Rename newusers.csv to test.csv
 		
   
-6) Set SF passwords
+6 - Set SF passwords
 ==================================
 	MANUALLY:
 	---------
@@ -104,7 +104,7 @@ Once done, go back to the Forms List, click on the Title of the form and search 
 		Rename newusers.csv to test.csv
 	
 
-7) SMS users that registration is complete:
+7 - SMS users that registration is complete:
 ==================================
 	Open Ablb_Registrations page
 	Click on the new Registration entry you want to action
