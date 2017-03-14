@@ -27,7 +27,11 @@ Community
 Delete any rows that don't need to be processed (duplicates or already processed)
 
 Save as newusers.csv
-      
+
+2.1 - Use Node Server for new members
+================================
+
+Run `node index` in the registration directory, which will generate the required `newusers.csv`
 
 3 - Update ODK form with new users: 
 ==================================
