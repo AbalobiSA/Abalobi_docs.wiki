@@ -8,7 +8,7 @@
 Repeat for all users before going on to next step
 
 
-2) Export list of registrations 
+2 - Export list of registrations 
 ==================================
 Use [SF Workbench](https://workbench.developerforce.com/query.php) or DataLoader to export the new registrations:    
 (set the date as needed)
