@@ -1,4 +1,4 @@
-1) Create SF users  
+1 - Create SF users  
 ==================
 
 1. [Open Ablb_Registrations page](https://eu5.salesforce.com/a0l/o)
