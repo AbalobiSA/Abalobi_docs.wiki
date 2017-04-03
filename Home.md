@@ -11,7 +11,7 @@ This site houses documentation for the **Abalobi** project - check out [www.abal
 * [[SalesForce|SalesForce]] / [[SalesForce1(mobile app)|SalesForce1]]
 * [[ODK|System-overview#opendatakit]]  /  [[ODK2.0|ODK2-Overview]]
 * [Heroku](Heroku)
-* [Heroku Postgress](Heroku Postgress)
+* [Heroku Postgress] (Heroku Postgress)
 * [Registration Process](registration-process)
 
 ***
