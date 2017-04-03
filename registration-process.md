@@ -7,8 +7,13 @@
 
 Repeat for all users before going on to next step
 
+2.1 - Use Node Server for new members
+================================
 
-2 - Export list of registrations 
+Run `node index` in the registration directory, which will generate the required `newusers.csv`
+
+
+2.2 - Manually Export list of registrations 
 ==================================
 Use [SF Workbench](https://workbench.developerforce.com/query.php) or DataLoader to export the new registrations:    
 (set the date as needed)
@@ -28,10 +33,7 @@ Delete any rows that don't need to be processed (duplicates or already processed
 
 Save as newusers.csv
 
-2.1 - Use Node Server for new members
-================================
 
-Run `node index` in the registration directory, which will generate the required `newusers.csv`
 
 3 - Update ODK form with new users: 
 ==================================
