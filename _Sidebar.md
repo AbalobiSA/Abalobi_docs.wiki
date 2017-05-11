@@ -1,7 +1,7 @@
 # Navigation
 
-- Home
+- [Home](Home)
 
 ---
 
-- ODK
+- [OpenDataKit](ODK2-Overview)
