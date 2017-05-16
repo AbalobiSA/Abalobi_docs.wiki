@@ -34,57 +34,51 @@ Below is a list of fields in this table:
 | crew_number__c | Number of crew members on boat |
 | current_direction__c | Optional - Ocean current direction |
 | current_strength__c | Optional - Ocean current strength |
-| device_id__c | REPLACE_ME |
-| displayed_profit__c | REPLACE_ME |
-| flag_submitted_by_another_user__c | REPLACE_ME |
+| device_id__c | ID / Serial Number of mobile device used to submit this trip |
+| displayed_profit__c | Calculated field - if fisher has logged fish for sale, this will be calculated against costs, if any |
+| flag_submitted_by_another_user__c | Will be true if main fisher ID and user do not match |
 | flag_submitted_by_non_proxy_approved_use__c | REPLACE_ME |
-| form_id__c | REPLACE_ME |
-| form_language__c | REPLACE_ME |
-| form_version__c | REPLACE_ME |
-| fuel_litres__c | REPLACE_ME |
-| func_minutes_to_complete_form__c | REPLACE_ME |
-| func_total_costs__c | REPLACE_ME |
-| gps_acc__c | REPLACE_ME |
-| gps_alt_m__c | REPLACE_ME |
-| gps_lat__c | REPLACE_ME |
-| gps_lon__c | REPLACE_ME |
+| form_id__c | UUID of odk form |
+| form_language__c | Language setting used in odk form |
+| form_version__c | Version of odk form |
+| fuel_litres__c | Optional - Litres of fuel used during this trip |
+| func_minutes_to_complete_form__c | ODK field - how long did it take to complete this form? Measured from first user interaction to form completion |
+| func_total_costs__c | Calculated field - Sum of all costs, if any |
+| gps_acc__c | GPS accuracy in metres of location |
+| gps_alt_m__c | GPS altitude |
+| gps_lat__c | GPS latitude  |
+| gps_lon__c | GPS longitude |
 | gps_track_has__c | REPLACE_ME |
-| Id | REPLACE_ME |
+| Id | Salesforce ID |
 | IsDeleted | REPLACE_ME |
-| landing_site__c | REPLACE_ME |
-| LastActivityDate | REPLACE_ME |
-| LastModifiedById | REPLACE_ME |
-| LastModifiedDate | REPLACE_ME |
-| LastReferencedDate | REPLACE_ME |
-| LastViewedDate | REPLACE_ME |
-| lkup_boat_id__c | REPLACE_ME |
-| lkup_community__c | REPLACE_ME |
-| lkup_landing_site__c | REPLACE_ME |
-| lkup_main_fisher_id__c | REPLACE_ME |
-| main_fisher_id__c | REPLACE_ME |
-| Name | REPLACE_ME |
-| nonlinked_boat_name__c | REPLACE_ME |
-| nonlinked_boat_owner_manual__c | REPLACE_ME |
-| nonlinked_boat_reg_num__c | REPLACE_ME |
-| nonlinked_boat_reg_type__c | REPLACE_ME |
-| nonlinked_boat_type__c | REPLACE_ME |
-| no_catch_reason__c | REPLACE_ME |
-| no_catch_target_species_list__c | REPLACE_ME |
-| no_catch_target_species_other__c | REPLACE_ME |
-| no_trip_reason_other__c | REPLACE_ME |
-| no_trip_reason__c | REPLACE_ME |
-| num_boats_local__c | REPLACE_ME |
-| num_boats_outside_ski__c | REPLACE_ME |
-| num_boats_sport__c | REPLACE_ME |
-| num_children_expected__c | REPLACE_ME |
+| landing_site__c | Landing site (key value) |
+| lkup_boat_id__c | Salesforce lookup of boat, if used |
+| lkup_community__c | Salesforce lookup of related community |
+| lkup_landing_site__c | Salesforce lookup of landing site |
+| lkup_main_fisher_id__c | Salesforce lookup of main fisher (links to User object) |
+| main_fisher_id__c | ID of main fisher (from User object, not a lookup!!!) |
+| Name | Salesforce Field |
+| nonlinked_boat_name__c | Optional - Name of boat used for this trip, if applicable |
+| nonlinked_boat_owner_manual__c | Optional - Name of boat owner, typed manually |
+| nonlinked_boat_reg_num__c | Optional - Boat registration number |
+| nonlinked_boat_reg_type__c | Optional - Boat registration type |
+| nonlinked_boat_type__c | Optional - Boat type |
+| no_catch_reason__c | If there was no catch, specify a reason |
+| no_catch_target_species_list__c | If there was no catch, what species were you planning on catching? Space separated list |
+| no_catch_target_species_other__c | If the target species is not on the prepopulated list, these additional species will be manually specified by the fisher |
+| no_trip_reason_other__c | Optional - Reason for trip cancellation, specified by fisher |
+| no_trip_reason__c | Optional - Reason for trip cancellation, selected from list |
+| num_boats_local__c | Number of local boats spotted during trip |
+| num_boats_outside_ski__c | Number of non-local Ski-boats spotted during trips |
+| num_boats_sport__c | Number of non-local recreational powerboats spotted during trips |
+| num_children_expected__c | Number of catch records attached to this trip |
 | num_children_in_sf__c | REPLACE_ME |
 | num_irp_linked__c | REPLACE_ME |
-| odk_date__c | REPLACE_ME |
-| odk_form_end_time__c | REPLACE_ME |
-| odk_form_start_time__c | REPLACE_ME |
-| odk_phonenumber__c | REPLACE_ME |
-| odk_uuid__c | REPLACE_ME |
-| OwnerId | REPLACE_ME |
+| odk_date__c | ODK Field - Form date |
+| odk_form_end_time__c | ODK Field - Form start time |
+| odk_form_start_time__c | ODK Field - Form end time |
+| odk_phonenumber__c | ODK Field |
+| odk_uuid__c | ODK Field - Form UUID |
 | permit_list_boat__c | REPLACE_ME |
 | permit_list_self__c | REPLACE_ME |
 | rollup_sum_catch_income__c | REPLACE_ME |
@@ -92,13 +86,13 @@ Below is a list of fields in this table:
 | shore_spots__c | REPLACE_ME |
 | shore_type__c | REPLACE_ME |
 | SystemModstamp | REPLACE_ME |
-| trip_date__c | REPLACE_ME |
-| trip_end_time__c | REPLACE_ME |
-| trip_has__c | REPLACE_ME |
-| trip_start_time__c | REPLACE_ME |
-| trip_today_or_prev__c | REPLACE_ME |
+| trip_date__c | Date of trip |
+| trip_end_time__c | Trip end time |
+| trip_has__c | Did trip occur? yes / no |
+| trip_start_time__c | Trip start time |
+| trip_today_or_prev__c | Did this trip happen today, or on a previous day? |
 | trip_type__c | REPLACE_ME |
 | user_id__c | REPLACE_ME |
-| weather__c | REPLACE_ME |
-| wind_direction__c | REPLACE_ME |
-| wind_strength__c | REPLACE_ME |
+| weather__c | Weather, selected from list |
+| wind_direction__c | Wind direction, selected from list |
+| wind_strength__c | Wind strength, selected from list |
