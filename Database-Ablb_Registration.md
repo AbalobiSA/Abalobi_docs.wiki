@@ -8,24 +8,24 @@ Below is a list of fields in this table:
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| AA_assigned_abalobi_id__c | REPLACE_ME |
-| AA_assigned_username__c | REPLACE_ME |
-| AA_has_been_processed__c | REPLACE_ME |
-| AA_have_sent_SMS__c | REPLACE_ME |
-| AA_process_result__c | REPLACE_ME |
-| app_version__c | REPLACE_ME |
-| birth_date__c | REPLACE_ME |
-| boat_engine_cc__c | REPLACE_ME |
-| boat_engine_hp__c | REPLACE_ME |
-| boat_expDate__c | REPLACE_ME |
-| boat_has_engine__c | REPLACE_ME |
-| boat_name__c | REPLACE_ME |
+| AA_assigned_abalobi_id__c | Algorithmically generated ID assigned to user. |
+| AA_assigned_username__c | Algorithmically generated username assigned to user. |
+| AA_has_been_processed__c | Has this registration been processed? ( yes / no ) |
+| AA_have_sent_SMS__c | Has this user been sms'd with their username & registration details?  |
+| AA_process_result__c | Status of registration processing ( added manually, processed automatically, ignored ) |
+| app_version__c | Version of the register app used to send this registration submission |
+| birth_date__c | Birth date of fisher |
+| boat_engine_cc__c | Optional - CC of boat engine, if registering a boat |
+| boat_engine_hp__c | Optional - Horsepower of boat engine, if registering a boat |
+| boat_expDate__c | Expiry date of boat licence |
+| boat_has_engine__c | Does your boat have an engine? ( yes / no ) |
+| boat_name__c | Boat name |
 | boat_other__c | REPLACE_ME |
-| boat_own__c | REPLACE_ME |
-| boat_reg__c | REPLACE_ME |
-| boat_type__c | REPLACE_ME |
-| cell_num_device__c | REPLACE_ME |
-| cell_num_personal__c | REPLACE_ME |
+| boat_own__c | Is this your own boat? true / false |
+| boat_reg__c | Registration number of boat |
+| boat_type__c | Type of boat ( bakkie, chukkie, skiboat ) |
+| cell_num_device__c | Cell number of this device |
+| cell_num_personal__c | Cell number of fisher registering |
 | coop_admin_id__c | REPLACE_ME |
 | coop_admin_name__c | REPLACE_ME |
 | coop_admin_nickname__c | REPLACE_ME |
