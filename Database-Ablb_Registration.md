@@ -1,6 +1,6 @@
 # Registrations Table
 
-Single catch records, each containing a single species. Each catch belongs to a trip record.
+Single registration records, provided from the Abalobi Register app on the Google Play Store, sent via OpenFn. These registrations are processed manually on SalesForce, within the GUI.
 
 [ <<< Back ](Database-Overview)
 
