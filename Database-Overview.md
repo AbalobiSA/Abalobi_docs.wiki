@@ -19,12 +19,12 @@ are updated on a regular basis.
 |:---------|:----------|
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
 | [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each containing potentially multiple catches.
-| Ablb_Registration__c | Single registration records, each requiring manual approval before users are created.
-| User | Main User object, created from processed registrations in the Ablb_Registration__c table.
-| Ablb_Boat__c | List of all boats registered with Abalobi via the registration app. |
-| Ablb_Co_op__c | List of all fisher co-operatives registered with Abalobi via the registration app. |
-| Ablb_Community__c | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
-| Ablb_Species__c | List of all species in the abalobi database. Each record contains species info, as well as a link to an image + other miscellaneous info |
+| [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each requiring manual approval before users are created.
+| [User](Database-User) | Main User object, created from processed registrations in the Ablb_Registration__c table.
+| [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. |
+| [Ablb_Co_op__c](Database-Ablb_Co_op) | List of all fisher co-operatives registered with Abalobi via the registration app. |
+| [Ablb_Community__c](Database-Ablb_Community) | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
+| [Ablb_Species__c](Database-Ablb_Species) | List of all species in the abalobi database. Each record contains species info, as well as a link to an image + other miscellaneous info |
 
 # Constant Tables
 
