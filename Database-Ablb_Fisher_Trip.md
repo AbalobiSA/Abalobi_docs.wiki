@@ -22,18 +22,18 @@ Below is a list of fields in this table:
 | cost_bait__c | Total cost of bait for this trip |
 | cost_food__c | Total cost of food used for this trip |
 | cost_fuel__c | Total cost of fuel used for this trip  |
-| cost_harbour_fee__c | REPLACE_ME |
-| cost_has__c | REPLACE_ME |
-| cost_oil__c | REPLACE_ME |
-| cost_other_amount__c | REPLACE_ME |
-| cost_other_description__c | REPLACE_ME |
-| cost_transport__c | REPLACE_ME |
-| CreatedById | REPLACE_ME |
-| CreatedDate | REPLACE_ME |
-| crew_list__c | REPLACE_ME |
-| crew_number__c | REPLACE_ME |
-| current_direction__c | REPLACE_ME |
-| current_strength__c | REPLACE_ME |
+| cost_harbour_fee__c | Harbour fee charged for this trip (Optional) |
+| cost_has__c | Does this trip have a cost? (yes/no) |
+| cost_oil__c | Optional - Oil cost for trip |
+| cost_other_amount__c | Optional - Miscellaneous costs for trip |
+| cost_other_description__c | Optional - Description for miscellaneous costs |
+| cost_transport__c | Optional - Transport cost for trip |
+| CreatedById | Salesforce Field |
+| CreatedDate | Salesforce Field |
+| crew_list__c | List of crew members  |
+| crew_number__c | Number of crew members on boat |
+| current_direction__c | Optional - Ocean current direction |
+| current_strength__c | Optional - Ocean current strength |
 | device_id__c | REPLACE_ME |
 | displayed_profit__c | REPLACE_ME |
 | flag_submitted_by_another_user__c | REPLACE_ME |
