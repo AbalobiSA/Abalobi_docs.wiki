@@ -18,7 +18,7 @@ are updated on a regular basis.
 | Table Name | Table Description |
 |:---------|:----------|
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
-| Ablb_Fisher_Trip__c | Single trip records, each containing potentially multiple catches.
+| [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each containing potentially multiple catches.
 | Ablb_Registration__c | Single registration records, each requiring manual approval before users are created.
 | User | Main User object, created from processed registrations in the Ablb_Registration__c table.
 | Ablb_Boat__c | List of all boats registered with Abalobi via the registration app. |
