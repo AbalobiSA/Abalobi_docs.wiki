@@ -37,7 +37,7 @@ Save as newusers.csv
 
 3 - Update ODK form with new users: 
 ==================================
-- Run "Download Fisher Forms" from the [Abalobi Dashboard](http://serene-badlands-18143.herokuapp.com)	
+- Run "Download Fisher Forms" from the [Abalobi Dashboard](http://abalobi-dashboard-ng2.herokuapp.com/)	
 - Extract the zip file - should have a form xml and a zip.  Check that List_Fishers.csv has some new fishers added. (Managers/Assistants won't show here)
   
 Log in to: 
