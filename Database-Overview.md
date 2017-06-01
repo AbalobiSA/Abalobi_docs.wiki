@@ -32,9 +32,11 @@ that
 | Ablb_Co_op_membership__c | Records linking fishers to their co-ops |
 
 # Constant Tables
+
 These are tables that contain information that will not change often -
 their names are self-explanatory.
 Many of these tables are used to populate choice-lists in the Fisher Logbook and other apps (e.g. bait types)
+
 | Table Name | Table Description |
 |:---------|:----------|
 | [Ablb_Community__c](Database-Ablb_Community) | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
@@ -52,6 +54,7 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 # Group data sharing 
 
 **Note: Currently unused - sharing is managed via SalesForce PublicGroups and sharing rules**
+
 | Table Name | Table Description |
 |:---------|:----------|
 | Ablb_Group__c | |
