@@ -14,15 +14,16 @@ that
 | Table Name | Table Description |
 |:---------|:----------|
 | [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each (currently) requiring manual approval before users are created.
-| [User](Database-User) | Main User object, created from processed registrations in the Ablb_Registration__c table.
-| [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. A unique id links these to a particular user |
+| [User](Database-User) | User information, mostly copied from the relevant Ablb_Registration__c record.
+| [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. A unique id links these to a particular User |
 
 # Trip Logs
 
 | Table Name | Table Description |
 |:---------|:----------|
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
-| [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each containing potentially multiple catches.
+| [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each potentially corresponding to multiple Ablb_Fisher_Catch__c records. Has date of trip, community, main fisher etc.
+| Ablb_Gps_Track__c | GPS track corresponding to a trip (where available) | 
 
 # Co-operatives info
 
@@ -39,15 +40,14 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 
 | Table Name | Table Description |
 |:---------|:----------|
-| [Ablb_Community__c](Database-Ablb_Community) | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
-| [Ablb_Species__c](Database-Ablb_Species) | List of all species in the abalobi database. Each record contains species info, as well as a link to an image + other miscellaneous info |
+| [Ablb_Community__c](Database-Ablb_Community) | List of all communities where Abalobi is used. Updated manually. Contains GPS co-ordinates and descriptin of community. Each community may have several landing sites |
+| [Ablb_Species__c](Database-Ablb_Species) | List of all species types. Each record contains regions where species is found, as well as a link to an image + other miscellaneous info |
 | Ablb_Bait_Types__c | | 
 | Ablb_Catch_Method__c | | 
-| Ablb_Landing_Site__c | | 
+| Ablb_Landing_Site__c | List of sites where fish and other species are landed (offloaded). Each landing site is linked to a specific community (Ablb_Community__c) | 
 | Ablb_No_Trip_Reason__c | | 
 | Ablb_User_Type__c | | 
 | Ablb_Global_Var__c | | 
-| Ablb_Gps_Track__c | | 
 | Ablb_Monitor_Role__c | | 
 
 
@@ -62,7 +62,7 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 
 # Monitor Tables
 
-These are tables used by the Shore Monitor system. They are not part
+These are tables used by the Abalobi Data Monitoring system. They are not part
 of the open-source scope of the Abalobi project.
 
 | Table Name | Table Description |
