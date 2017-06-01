@@ -10,45 +10,61 @@ and how best to use them.
 that
 [here](Database-FullTableList).
 
-# Main Tables
+# User info
+| Table Name | Table Description |
+|:---------|:----------|
+| [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each (currently) requiring manual approval before users are created.
+| [User](Database-User) | Main User object, created from processed registrations in the Ablb_Registration__c table.
+| [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. A unique id links these to a particular user |
 
-All tables in the main list are our most commonly used tables which
-are updated on a regular basis.
+# Trip Logs
 
 | Table Name | Table Description |
 |:---------|:----------|
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
 | [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each containing potentially multiple catches.
-| [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each requiring manual approval before users are created.
-| [User](Database-User) | Main User object, created from processed registrations in the Ablb_Registration__c table.
-| [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. |
+
+# Co-operatives info
+
+| Table Name | Table Description |
+|:---------|:----------|
 | [Ablb_Co_op__c](Database-Ablb_Co_op) | List of all fisher co-operatives registered with Abalobi via the registration app. |
-| [Ablb_Community__c](Database-Ablb_Community) | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
-| [Ablb_Species__c](Database-Ablb_Species) | List of all species in the abalobi database. Each record contains species info, as well as a link to an image + other miscellaneous info |
+| Ablb_Co_op_membership__c | Records linking fishers to their co-ops |
 
 # Constant Tables
-
 These are tables that contain information that will not change often -
 their names are self-explanatory.
+Many of these tables are used to populate choice-lists in the Fisher Logbook and other apps (e.g. bait types)
+| Table Name | Table Description |
+|:---------|:----------|
+| [Ablb_Community__c](Database-Ablb_Community) | List of all communities regisred with Abalobi, updated manually. Contains GPS co-ordinates and community information. |
+| [Ablb_Species__c](Database-Ablb_Species) | List of all species in the abalobi database. Each record contains species info, as well as a link to an image + other miscellaneous info |
+| Ablb_Bait_Types__c | | 
+| Ablb_Catch_Method__c | | 
+| Ablb_Landing_Site__c | | 
+| Ablb_No_Trip_Reason__c | | 
+| Ablb_User_Type__c | | 
+| Ablb_Global_Var__c | | 
+| Ablb_Gps_Track__c | | 
+| Ablb_Monitor_Role__c | | 
 
-- Ablb_Bait_Types__c
-- Ablb_Catch_Method__c
-- Ablb_Co_op_membership__c
-- Ablb_Landing_Site__c
-- Ablb_No_Trip_Reason__c
-- Ablb_User_Type__c
-- Ablb_Global_Var__c
-- Ablb_Gps_Track__c
-- Ablb_Group__c
-- Ablb_Group_membership__c
+
+# Group data sharing 
+
+**Note: Currently unused - sharing is managed via SalesForce PublicGroups and sharing rules**
+| Table Name | Table Description |
+|:---------|:----------|
+| Ablb_Group__c | |
+| Ablb_Group_membership__c | |
 
 # Monitor Tables
 
 These are tables used by the Shore Monitor system. They are not part
 of the open-source scope of the Abalobi project.
 
-- Ablb_Monitor_Catch__c
-- Ablb_Monitor_Day__c
-- Ablb_Monitor_Role__c
-- Ablb_Monitor_Sample__c
-- Ablb_Monitor_Trip__c
+| Table Name | Table Description |
+|:---------|:----------|
+| Ablb_Monitor_Catch__c | | 
+| Ablb_Monitor_Day__c | | 
+| Ablb_Monitor_Sample__c | | 
+| Ablb_Monitor_Trip__c | | 
