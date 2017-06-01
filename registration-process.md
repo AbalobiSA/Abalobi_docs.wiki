@@ -48,7 +48,7 @@ https://abalobi-fisher.appspot.com/Aggregate.html#management/forms///
 ```  
 Click "Add New Form"
 Upload the xml Form Definition
-Upload the zip media files
+Upload the zip media files   **(NB!! Ensure the media file zip always has the same name as before, otherwise multiple zip files are downloaded with the form to fishers' phones)**
 Click Upload Form. This may take a while.
 ```
 Once done, go back to the Forms List, click on the Title of the form and search for the second "version" string - check that it is as expected (starts with today's date)
