@@ -8,24 +8,24 @@ Below is a list of fields in this table:
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| all_or_self_only__c | Specifies whether the recorded catches are belonging to the whole boat, or only to the main fisher. |
-| boat_as_per_profile__c | Was this trip on the boat registered to the main fisher's profile? yes or no field |
+| all_or_self_only__c | Specifies whether the recorded catches are the total catch of the whole boat, or only of the fisher indicated (main_fisher_id__c). |
+| boat_as_per_profile__c | Was this trip made on the boat registered to the main fisher's profile? yes or no field |
 | boat_skipper_manual__c | Name of boat skipper for this trip, entered manually |
-| boat_id__c | REPLACE_ME |
-| catch_has__c | Does this trip contain catches? Yes or no |
+| boat_id__c | Unique identifier linking to a boat in Ablb_Boat__c. Only populated if boat_as_per_profile__c is yes |
+| catch_has__c | Were species caught on this trip? (i.e. are their linked Ablb_Fisher_Catch__c records?) Yes or no |
 | catch_method_list__c | Catch method(s) used on this trip |
-| catch_specie_list__c | Species caught on this trip |
+| catch_specie_list__c | Species caught on this trip. Space-delimited list. **Should not be used for stats/reporting** - rather iterate over the linked Ablb_Fisher_Catch__c records. |
 | comment_has__c | Does this trip have a comment entered by the main fisher? yes or no |
 | comment_image2_url__c | URL of image supplied with comments (can be up to 3) |
 | comment_image3_url__c | URL of image supplied with comments (can be up to 3) |
 | comment_image_url__c | URL of image supplied with comments (can be up to 3) |
 | comment_text__c | Comment written by main fisher, if any |
-| community__c | Community / Location of trip (key value) |
+| community__c | Community / Location of trip (value as per a record in Ablb_Community__c) |
 | cost_bait__c | Total cost of bait for this trip |
 | cost_food__c | Total cost of food used for this trip |
 | cost_fuel__c | Total cost of fuel used for this trip  |
 | cost_harbour_fee__c | Harbour fee charged for this trip (Optional) |
-| cost_has__c | Does this trip have a cost? (yes/no) |
+| cost_has__c | Did the fisher record costs for this trip? (yes/no) |
 | cost_oil__c | Optional - Oil cost for trip |
 | cost_other_amount__c | Optional - Miscellaneous costs for trip |
 | cost_other_description__c | Optional - Description for miscellaneous costs |
@@ -33,11 +33,11 @@ Below is a list of fields in this table:
 | CreatedById | Salesforce Field |
 | CreatedDate | Salesforce Field |
 | crew_list__c | List of crew members  |
-| crew_number__c | Number of crew members on boat |
+| crew_number__c | Number of crew members on boat (including skipper) |
 | current_direction__c | Optional - Ocean current direction |
 | current_strength__c | Optional - Ocean current strength |
 | device_id__c | ID / Serial Number of mobile device used to submit this trip |
-| displayed_profit__c | Calculated field - if fisher has logged fish for sale, this will be calculated against costs, if any |
+| displayed_profit__c | Calculated field **for debugging purposes only!! Don't generate stats/reporting from this record, there is a bug in form version v2_0**   Calculation of income (sale of species) minus costs for trip |
 | flag_submitted_by_another_user__c | Will be true if main fisher ID and user do not match |
 | flag_submitted_by_non_proxy_approved_use__c | REPLACE_ME |
 | form_id__c | UUID of odk form |
