@@ -14,7 +14,7 @@ Below is a list of fields in this table:
 | boat_id__c | Unique identifier linking to a boat in Ablb_Boat__c. Only populated if boat_as_per_profile__c is yes |
 | catch_has__c | Were species caught on this trip? (i.e. are their linked Ablb_Fisher_Catch__c records?) Yes or no |
 | catch_method_list__c | Catch method(s) used on this trip |
-| catch_specie_list__c | Species caught on this trip. Space-delimited list. **Should not be used for stats/reporting** - rather iterate over the linked Ablb_Fisher_Catch__c records. |
+| catch_specie_list__c | Species caught on this trip. Space-delimited list. **!!!!! Should not be used for stats/reporting !!!!!** - rather iterate over the linked Ablb_Fisher_Catch__c records. |
 | comment_has__c | Does this trip have a comment entered by the main fisher? yes or no |
 | comment_image2_url__c | URL of image supplied with comments (can be up to 3) |
 | comment_image3_url__c | URL of image supplied with comments (can be up to 3) |
@@ -37,28 +37,28 @@ Below is a list of fields in this table:
 | current_direction__c | Optional - Ocean current direction |
 | current_strength__c | Optional - Ocean current strength |
 | device_id__c | ID / Serial Number of mobile device used to submit this trip |
-| displayed_profit__c | Calculated field **for debugging purposes only!! Don't generate stats/reporting from this record, there is a bug in form version v2_0**   Calculation of income (sale of species) minus costs for trip |
-| flag_submitted_by_another_user__c | Will be true if main fisher ID and user do not match |
+| displayed_profit__c | Calculated field **!!!!! for debugging purposes only!! Don't generate stats/reporting from this record, there is a bug in form version v2_0 !!!!!**   Calculation of income (sale of species) minus costs for trip |
+| flag_submitted_by_another_user__c | ** (currently not implemented) ** Will be true if main fisher ID and user do not match |
 | flag_submitted_by_non_proxy_approved_use__c | REPLACE_ME |
 | form_id__c | UUID of odk form |
 | form_language__c | Language setting used in odk form |
 | form_version__c | Version of odk form |
 | fuel_litres__c | Optional - Litres of fuel used during this trip |
-| func_minutes_to_complete_form__c | ODK field - how long did it take to complete this form? Measured from first user interaction to form completion |
-| func_total_costs__c | Calculated field - Sum of all costs, if any |
-| gps_acc__c | GPS accuracy in metres of location |
-| gps_alt_m__c | GPS altitude |
+| func_minutes_to_complete_form__c | ODK field - how long did it take to complete this form? Measured from first user interaction to form completion. ** This is a SalesForce calculated field - it is not calculated in the form itself ** |
+| func_total_costs__c | Calculated field - Sum of all costs, if any  ** (Need to confirm whether implemented) This is a SalesForce calculated field - it is not calculated in the form itself **  |
+| gps_acc__c | GPS location accuracy in metres|
+| gps_alt_m__c | GPS altitude in metres |
 | gps_lat__c | GPS latitude  |
 | gps_lon__c | GPS longitude |
-| gps_track_has__c | REPLACE_ME |
-| Id | Salesforce ID |
-| IsDeleted | REPLACE_ME |
-| landing_site__c | Landing site (key value) |
+| gps_track_has__c | A GPS track was included in the trip log and is linked to this record. It can be found in Ablb_Gps_Track__c |
+| Id | SalesForce ID |
+| IsDeleted | Salesforce Field  |
+| landing_site__c | Landing site (value as per a record in Ablb_Landing_Site__c) |
 | lkup_boat_id__c | Salesforce lookup of boat, if used |
-| lkup_community__c | Salesforce lookup of related community |
+| lkup_community__c | Salesforce lookup of community |
 | lkup_landing_site__c | Salesforce lookup of landing site |
 | lkup_main_fisher_id__c | Salesforce lookup of main fisher (links to User object) |
-| main_fisher_id__c | ID of main fisher (from User object, not a lookup!!!) |
+| main_fisher_id__c | Abalobi ID of main fisher (abalobi_id__c on User object). Not a lookup!!! |
 | Name | Salesforce Field |
 | nonlinked_boat_name__c | Optional - Name of boat used for this trip, if applicable |
 | nonlinked_boat_owner_manual__c | Optional - Name of boat owner, typed manually |
@@ -66,35 +66,35 @@ Below is a list of fields in this table:
 | nonlinked_boat_reg_type__c | Optional - Boat registration type |
 | nonlinked_boat_type__c | Optional - Boat type |
 | no_catch_reason__c | If there was no catch, specify a reason |
-| no_catch_target_species_list__c | If there was no catch, what species were you planning on catching? Space separated list |
-| no_catch_target_species_other__c | If the target species is not on the prepopulated list, these additional species will be manually specified by the fisher |
+| no_catch_target_species_list__c | If there was no catch, what species were you trying to catch? Space separated list |
+| no_catch_target_species_other__c | Manually specified species (If a target species is not on the prepopulated list) |
 | no_trip_reason_other__c | Optional - Reason for trip cancellation, specified by fisher |
-| no_trip_reason__c | Optional - Reason for trip cancellation, selected from list |
+| no_trip_reason__c | Optional - Reason for trip cancellation, selected from list (value as per a record in Ablb_No_Trip_Reason__c) |
 | num_boats_local__c | Number of local boats spotted during trip |
-| num_boats_outside_ski__c | Number of non-local Ski-boats spotted during trips |
-| num_boats_sport__c | Number of non-local recreational powerboats spotted during trips |
-| num_children_expected__c | Number of catch records attached to this trip |
-| num_children_in_sf__c | REPLACE_ME |
-| num_irp_linked__c | REPLACE_ME |
-| odk_date__c | ODK Field - Form date |
+| num_boats_outside_ski__c | Number of non-local Ski-boats spotted during trip |
+| num_boats_sport__c | Number of non-local recreational powerboats spotted during trip |
+| num_children_expected__c | Number of catch records attached to this trip in odk |
+| num_children_in_sf__c | Number of Ablb_Fisher_Catch__c records linked to this trip. Should be the same as num_children_expected__c |
+| num_irp_linked__c | Number of IRP licences applicable to the species caught on this trip |
+| odk_date__c | ODK Field - Phone date when log was filled in. Not necessarily the date of the trip (see trip_date__c) |
 | odk_form_end_time__c | ODK Field - Form start time |
 | odk_form_start_time__c | ODK Field - Form end time |
 | odk_phonenumber__c | ODK Field |
 | odk_uuid__c | ODK Field - Form UUID |
 | permit_list_boat__c | REPLACE_ME |
 | permit_list_self__c | REPLACE_ME |
-| rollup_sum_catch_income__c | REPLACE_ME |
-| sea_condition__c | REPLACE_ME |
-| shore_spots__c | REPLACE_ME |
-| shore_type__c | REPLACE_ME |
-| SystemModstamp | REPLACE_ME |
-| trip_date__c | Date of trip |
-| trip_end_time__c | Trip end time |
+| rollup_sum_catch_income__c | SalesForce roll-up summary of income generated by sales of species, as per linked Ablb_Fisher_Catch__c records |
+| sea_condition__c | Sea condition during trip |
+| shore_spots__c | If a shore-trip, what spots were species harvested at |
+| shore_type__c | What type of shore trip was this (estuarine or shore-line) |
+| SystemModstamp | Salesforce Field |
+| trip_date__c | Actual date of trip (may be different from date recorded in odk - odk_date__c) |
+| trip_end_time__c | Trip end time as reported by fisher |
 | trip_has__c | Did trip occur? yes / no |
-| trip_start_time__c | Trip start time |
+| trip_start_time__c | Trip start time as reported by fisher |
 | trip_today_or_prev__c | Did this trip happen today, or on a previous day? |
-| trip_type__c | REPLACE_ME |
-| user_id__c | REPLACE_ME |
+| trip_type__c | Boat fishing trip or a shore fishing/harvesting trip? |
+| user_id__c | Username of User submitting this form in odk |
 | weather__c | Weather, selected from list |
 | wind_direction__c | Wind direction, selected from list |
 | wind_strength__c | Wind strength, selected from list |
