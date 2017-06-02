@@ -1,6 +1,14 @@
 # Registrations Table
 
-Single registration records, provided from the Abalobi Register app on the Google Play Store, sent via OpenFn. These registrations are processed manually on SalesForce, within the GUI.
+Single registration records, provided from the Abalobi Register app on the Google Play Store, sent to SalesForce via OpenFn. These registrations are processed manually on SalesForce, within the GUI.
+Registration may be for:
+- A fisher
+- An Abalobi Local Fisher Assistant (appears as fisher_manager in the database)
+- A monitor
+- A monitor manager
+
+Type is indicated in `usertype__c`.
+In the descriptions below, note that in many cases "fisher" could refer to "monitor"/"assistant"/"manager"
 
 [ <<< Back ](Database-Overview)
 
@@ -8,12 +16,12 @@ Below is a list of fields in this table:
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| AA_assigned_abalobi_id__c | Algorithmically generated ID assigned to user. |
-| AA_assigned_username__c | Algorithmically generated username assigned to user. |
+| AA_assigned_abalobi_id__c | Algorithmically generated unique ID assigned to user. Typically firstname_surname. |
+| AA_assigned_username__c | Algorithmically generated SalesForce username assigned to user. Typically firstname@a.b or firstname<birthyear>@a.b |
 | AA_has_been_processed__c | Has this registration been processed? ( yes / no ) |
 | AA_have_sent_SMS__c | Has this user been sms'd with their username & registration details?  |
 | AA_process_result__c | Status of registration processing ( added manually, processed automatically, ignored ) |
-| app_version__c | Version of the register app used to send this registration submission |
+| app_version__c | Version of the Register app used to send this registration submission |
 | birth_date__c | Birth date of fisher |
 | boat_engine_cc__c | Optional - CC of boat engine, if registering a boat |
 | boat_engine_hp__c | Optional - Horsepower of boat engine, if registering a boat |
@@ -24,30 +32,30 @@ Below is a list of fields in this table:
 | boat_own__c | Is this your own boat? true / false |
 | boat_reg__c | Registration number of boat |
 | boat_type__c | Type of boat ( bakkie, chukkie, skiboat ) |
-| cell_num_device__c | Cell number of this device |
+| cell_num_device__c | Cell number of this device (only asked for monitors) |
 | cell_num_personal__c | Cell number of fisher registering |
-| coop_admin_id__c | REPLACE_ME |
-| coop_admin_name__c | REPLACE_ME |
-| coop_admin_nickname__c | REPLACE_ME |
-| coop_admin_surname__c | REPLACE_ME |
-| co_op_name__c | REPLACE_ME |
-| co_op_reg_num__c | REPLACE_ME |
-| CreatedById | REPLACE_ME |
-| CreatedDate | REPLACE_ME |
-| device_manufacturer__c | REPLACE_ME |
-| device_model__c | REPLACE_ME |
-| device_platform__c | REPLACE_ME |
-| device_serial__c | REPLACE_ME |
-| device_uuid__c | REPLACE_ME |
-| device_version__c | REPLACE_ME |
-| email_is_my_own__c | REPLACE_ME |
-| email__c | REPLACE_ME |
+| coop_admin_id__c | Id number of Co-op administrator (Co-op registration) |
+| coop_admin_name__c | First name of Co-op administrator |
+| coop_admin_nickname__c | Nickname of Co-op administrator |
+| coop_admin_surname__c | Last name of Co-op administrator |
+| co_op_name__c | Nme of Co-op|
+| co_op_reg_num__c | Co-op Registration number |
+| CreatedById | Salesforce Field |
+| CreatedDate | Salesforce Field |
+| device_manufacturer__c | Registration device info  |
+| device_model__c | Registration device info |
+| device_platform__c | Registration device info |
+| device_serial__c | Registration device info - useful for recognising multiple registrations by the same person |
+| device_uuid__c | Registration device info - useful for recognising multiple registrations by the same person  |
+| device_version__c | Registration device info |
+| email_is_my_own__c | E-mail provided is the fisher's own e-mail address (some use e-mail belonging to Local Fisher Assistant) |
+| email__c | Registrant e-mail address |
 | fisher_boat_type__c | REPLACE_ME |
-| fisher_co_op_name__c | REPLACE_ME |
-| fisher_in_co_op__c | REPLACE_ME |
-| fishes_from_boat__c | REPLACE_ME |
-| fishes_from_shore__c | REPLACE_ME |
-| gender__c | REPLACE_ME |
+| fisher_co_op_name__c | Co-op fisher belongs to  |
+| fisher_in_co_op__c | Is fisher a member of a co-op? |
+| fishes_from_boat__c | Fisher usually fishes from a boat? |
+| fishes_from_shore__c | Fisher usually fishes from shore? |
+| gender__c | Gender of fisher |
 | has_license_com_other__c | REPLACE_ME |
 | has_license_com_tlf__c | REPLACE_ME |
 | has_license_com_wcrl__c | REPLACE_ME |
@@ -56,30 +64,30 @@ Below is a list of fields in this table:
 | has_license_recreational__c | REPLACE_ME |
 | home_community_custom__c | REPLACE_ME |
 | home_community__c | REPLACE_ME |
-| Id | REPLACE_ME |
-| id_number__c | REPLACE_ME |
-| IsDeleted | REPLACE_ME |
-| LastActivityDate | REPLACE_ME |
-| LastModifiedById | REPLACE_ME |
-| LastModifiedDate | REPLACE_ME |
-| LastReferencedDate | REPLACE_ME |
-| LastViewedDate | REPLACE_ME |
+| Id | Salesforce Field - unique ID |
+| id_number__c | Fisher South African ID number |
+| IsDeleted | Salesforce Field |
+| LastActivityDate | Salesforce Field |
+| LastModifiedById | Salesforce Field |
+| LastModifiedDate | Salesforce Field |
+| LastReferencedDate | Salesforce Field |
+| LastViewedDate | Salesforce Field |
 | licence_com_other_number__c | REPLACE_ME |
 | licence_com_tlf_number__c | REPLACE_ME |
 | licence_com_wcrl_number__c | REPLACE_ME |
 | licence_irp_number__c | REPLACE_ME |
 | licence_recreational_number__c | REPLACE_ME |
-| Name | REPLACE_ME |
-| name__c | REPLACE_ME |
-| nickname__c | REPLACE_ME |
-| OwnerId | REPLACE_ME |
-| password__c | REPLACE_ME |
-| permission_daff__c | REPLACE_ME |
-| permission_local_assistant__c | REPLACE_ME |
-| photo_boat__c | REPLACE_ME |
-| photo_selfie__c | REPLACE_ME |
-| preferred_language__c | REPLACE_ME |
-| surname__c | REPLACE_ME |
-| SystemModstamp | REPLACE_ME |
+| Name | Autogenerated Salesforce Field - not the fisher's name! |
+| name__c | First name of fisher |
+| nickname__c | Name by which fisher is known in his community |
+| OwnerId | Salesforce Field |
+| password__c | password selected by the fisher |
+| permission_daff__c | Fisher has agreed to share his data with DAFF |
+| permission_local_assistant__c | Fisher has agreed to share his data with the Abalobi Local Fisher Assistant |
+| photo_boat__c | URL to photo of the boat |
+| photo_selfie__c | URL to photo of the fisher |
+| preferred_language__c | Fisher's preferred language |
+| surname__c | Fisher surname |
+| SystemModstamp | Salesforce Field |
 | usertype__c | REPLACE_ME |
 | uuid_timestamp__c | REPLACE_ME |
