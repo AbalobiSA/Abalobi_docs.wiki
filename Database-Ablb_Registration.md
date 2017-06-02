@@ -62,8 +62,8 @@ Below is a list of fields in this table:
 | has_license_com__c | REPLACE_ME |
 | has_license_irp__c | REPLACE_ME |
 | has_license_recreational__c | REPLACE_ME |
-| home_community_custom__c | REPLACE_ME |
-| home_community__c | REPLACE_ME |
+| home_community_custom__c | Community where fisher resides - entered manually |
+| home_community__c | Community where fisher resides - selected from a list (matches either the key or English text of a record in Ablb_Community__c |
 | Id | Salesforce Field - unique ID |
 | id_number__c | Fisher South African ID number |
 | IsDeleted | Salesforce Field |
