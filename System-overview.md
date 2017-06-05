@@ -262,18 +262,18 @@ Our backend platform consists of a variety of sub-platforms, each with a unique 
 
 #### Technical Details
 
-- Salesforce (using free non-profit licences)
+- [Salesforce (using free non-profit licences)](SalesForce)
 - Heroku PostgreSQL (database mirror, web-app hosting platform)
 - Skyvia (database mirror)
 - Nodejs REST-API & Server - Sails.js
-- MessageG8 SMS API as a service
+- [MessageG8 SMS API as a service](http://www.messagegate.mobi/)
 
 -----
 
 # Open Source Tools
 
-- OpenFn
-- ODK Collect (Android app)
+- [OpenFn](https://www.openfn.org)
+- [ODK Collect (Android app)](ODK2-Overview)
 - ODK Aggregate (JSP Server app for handling ODK submissions)
 - Android apps build in Ionic v1 framework with AngularJS
 
