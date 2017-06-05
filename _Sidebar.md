@@ -5,6 +5,7 @@
 - [Database Overview](Database-Overview)
 
 **Tools & Platforms**
+- [Open Data Kit](https://opendatakit.org/)
 - [Salesforce](SalesForce)
 - [Reports & Dashboards](Reports-and-Dashboards)
 - [Heroku](Heroku)
