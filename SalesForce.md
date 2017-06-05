@@ -1,6 +1,19 @@
 **This page is still under construction - links will be added as the content is created**
 
+
+
 ***
+
+[www.salesforce.com](www.salesforce.com)
+
+SalesForce is actually built as for CRM (Customer Resource Management) - for sales teams needing to keep track of all their sales-leads and to track performance. 
+
+The reason why we are using it is:
+* It is a highly customisable database. Even though it was designed for CRM, it can be used for something completely different, like storing a database of fisher catch data.
+* It provides a **free enterprise licence for non-profits**, providing 10 full SalesForce licences, and discounted further licences. 
+* It provides built-in reporting and dashboard features for visualising data
+
+------
 
 * Licences
     * Licences / cost
