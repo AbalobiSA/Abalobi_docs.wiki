@@ -1,43 +1,144 @@
-The Abalobi data capturing and display is supported by several elements:
+# Abalobi
 
-# OpenDataKit
-[opendatakit.org](opendatakit.org)
+The Abalobi Project is an open-source project built on top of various sytems and platforms.
+The following is a list of our projects, the technologies we use, as well as why we use them.
 
-To quote their site: Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions.
+-----
 
-We use ODK to:
-* Create forms for inputting survey data on mobile phones (via the ODK Collect app)
-* Store the data captured on a central server (ODK Aggregate, typically running on a free Google AppEngine)
+### Overview
 
-# Open[Fn]
-[www.openfn.org](www.openfn.org)
+Our full system spec is split into the following categories:
 
-Open[Fn] allows automatic transfer of data between different systems.
-We use Open[Fn] to map all our survey data into Salesforce.
+- Mobile Apps
+- Web Apps
+- Dataserver
+- Open-source platforms & tools
 
-# SalesForce
-[www.salesforce.com](www.salesforce.com)
+-----
 
-SalesForce is actually built as for CRM (Customer Resource Management) - for sales teams needing to keep track of all their sales-leads and to track performance. 
+# Mobile Apps
 
-The reason why we are using it is:
-* It is a highly customisable database. Even though it was designed for CRM, it can be used for something completely different, like storing a database of fisher catch data.
-* It provides a **free enterprise licence for non-profits**, providing 10 full SalesForce licences, and discounted further licences. 
-* It provides built-in reporting and dashboard features for visualising data
+### Abalobi Fisher
+**Who is it for?**
+Abalobi Fisher is our main launcher app, designed to be used by fishers from various backgrounds.
 
-# SalesForce1 
-This is a free mobile app for SalesForce. 
-It gives users access to report charts and data. We use it to feed reports from the fisher catch data right back to the fisher who is logging the data.
+**What can it do?**
+Provides a menu to launch suite of various apps providing following features:
 
-# Abalobi Register
-This is an open-source mobile app, hosted on the play store. We use
-this to sign-up new fishers on the Abalobi system. Information from this
-app gets sent through to OpenFn, and mapped across to SalesForce.
+- Fishing catch log & analytics
+- Communication between fishers
+- Data sharing & export
+- Personal accounting
+- Safety-at-sea system
+- Viewing latest fishing regulations, notices and management meeting outcome
+- Configurable language options
 
-# Abalobi Fisher Analytics
-An open-source mobile app, hosted on the play store. Fishers use this
-app to view their catch / expenses data.
+**Technical Information**
+Tools used:
 
-# Abalobi Fisher
-An open-source mobile app, this is the main launcher app that is used
-as a gateway to all the other apps in the abalobi app suite.
+- Ionic Framework with AngularJS
+- Telegram
+- ODK Collect (from the OpenDataKit Project)
+- Abalobi Fisher Analytics
+
+### Abalobi Register
+**Who is it for?**
+Abalobi Register is the gateway into the Abalobi system, designed for and used by artisanal fishers.
+
+**What can it do?**
+Captures information from fishers, which is then used to register them on the Abalobi Dataserver.
+The following features are provided:
+
+- User registration (fishers, managers, data analysts)
+- Co-op registration
+- Terms & Conditions for datasharing with DAFF (Department of Agriculture, Forestry and Fisheries)
+- Username & Password validation
+- Image uploading
+- Handling of slow / intermittent mobile connections
+- Supports various language configurations
+
+
+
+**Technical Information**
+Tools used:
+
+- Ionic Framework with AngularJS
+
+### Abalobi Fisher Analytics
+**Who is it for?**
+Abalobi Fisher Analytics is used by artisanal fishers, as well as managers in fishing communities.
+
+**What can it do?**
+Provides various charts and analytics to fishers & managers, which can be used to manage spending, keep track of fishing quotas and provide various other helpful insights.
+
+The following features are provided:
+
+- View income/expenditure per fisher
+- View recent trip data
+- Secure sign-in supporting multiple users
+- View catch volumes over time / per community / species
+
+
+
+**Technical Information**
+Tools used:
+
+- Ionic Framework with AngularJS
+- d3 JavaScript charting library
+
+
+
+-------
+
+### Dataserver
+
+#### Features
+
+- Continuous data collection
+- User profile handling with authentication
+- Secure user data ownership ( permission & authentication based )
+- Daily validation checks from internal scripts
+- Semi-automated signup / registration process
+- Configured to be able to easily integrate with multiple platform types
+
+#### Technical Details
+
+- Salesforce (using free non-profit licences)
+- Heroku PostgreSQL (database mirror, web-app hosting platform)
+- Skyvia (database mirror)
+- Nodejs REST-API & Server - Sails.js
+
+-----
+
+### Open Source Tools
+
+- OpenFn
+- ODK Collect (Android app)
+- ODK Aggregate (JSP Server app for handling ODK submissions)
+- Android apps build in Ionic v1 framework with AngularJS
+
+
+
+
+Daily validation check
+List of apps
+Short list for each one ( bluuet points ) of features & what they allow a user to do
+
+for each app / system part
+
+- Who is it for?
+- What can it do
+
+Web apps:
+- Abalobi Hook2Cook
+- Monitor Analytics
+- Internal Dashboard
+
+Scripts:
+- Abalobi Validation Scripts
+
+Android versions supported:
+(Footer of app section)
+
+iOS not currently supported for mobile apps
+as we focus on types of devices most likely used by fishers
