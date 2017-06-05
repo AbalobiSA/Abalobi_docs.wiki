@@ -9,10 +9,10 @@ The following is a list of our projects, the technologies we use, as well as why
 
 Our full system spec is split into the following categories:
 
-- [Mobile Apps][]
-- [Web Apps]
-- [Dataserver]
-- [Open-source platforms & tools]
+- [Mobile Apps](#mobile-apps)
+- [Web Apps](#web-apps)
+- [Dataserver](#dataserver)
+- [Open-source platforms & tools](#open-source-tools)
 
 -----
 
