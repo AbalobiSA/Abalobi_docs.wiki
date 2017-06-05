@@ -26,6 +26,7 @@ Android devices running android KitKat 4.4.0 and above.
 
 iOS is not currently supported for mobile apps as we focus on types of devices most likely used by fishers, these devices predominantly being low-cost android smartphones.
 
+-----
 
 ### Abalobi Fisher
 
@@ -54,6 +55,8 @@ Tools used:
 - ODK Collect (from the OpenDataKit Project)
 - Abalobi Fisher Analytics
 
+-----
+
 ### Abalobi Register
 
 **Who is it for?**
@@ -81,6 +84,8 @@ Tools used:
 
 - Ionic Framework with AngularJS
 
+-----
+
 ### Abalobi Fisher Analytics
 
 **Who is it for?**
@@ -107,6 +112,8 @@ Tools used:
 - Ionic Framework with AngularJS
 - d3 JavaScript charting library
 
+-----
+
 ### Abalobi Monitor Survey
 
 **Who is it for?**
@@ -131,6 +138,8 @@ The following features are provided:
 Tools used:
 
 - Ionic Framework with AngularJS
+
+-----
 
 ### Abalobi Monitor Launcher
 
@@ -179,6 +188,8 @@ Tools used:
 - Angular 2 by Google
 - SailsJS API
 
+-----
+
 ### Abalobi Monitor Analytics
 
 **Who is it for?**
@@ -199,6 +210,8 @@ Tools used:
 
 - Ionic Framework v1
 - AngularJS by Google
+
+-----
 
 
 
