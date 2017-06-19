@@ -5,26 +5,26 @@
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| comments__c | REPLACE_ME |
-| CreatedById | REPLACE_ME |
-| CreatedDate | REPLACE_ME |
-| daff_prefix__c | REPLACE_ME |
-| gps_alt_m__c | REPLACE_ME |
-| gps_lat__c | REPLACE_ME |
-| gps_lon__c | REPLACE_ME |
-| Id | REPLACE_ME |
-| image_url__c | REPLACE_ME |
-| IsDeleted | REPLACE_ME |
-| LastModifiedById | REPLACE_ME |
-| LastModifiedDate | REPLACE_ME |
-| LastReferencedDate | REPLACE_ME |
-| LastViewedDate | REPLACE_ME |
-| Name | REPLACE_ME |
-| name_afr__c | REPLACE_ME |
-| name_eng__c | REPLACE_ME |
-| OwnerId | REPLACE_ME |
-| province_abbreviation__c | REPLACE_ME |
-| region__c | REPLACE_ME |
-| SystemModstamp | REPLACE_ME |
-| unique_ext_id__c | REPLACE_ME |
+| comments__c | TO_BE_ADDED |
+| CreatedById | TO_BE_ADDED |
+| CreatedDate | TO_BE_ADDED |
+| daff_prefix__c | TO_BE_ADDED |
+| gps_alt_m__c | TO_BE_ADDED |
+| gps_lat__c | TO_BE_ADDED |
+| gps_lon__c | TO_BE_ADDED |
+| Id | TO_BE_ADDED |
+| image_url__c | TO_BE_ADDED |
+| IsDeleted | TO_BE_ADDED |
+| LastModifiedById | TO_BE_ADDED |
+| LastModifiedDate | TO_BE_ADDED |
+| LastReferencedDate | TO_BE_ADDED |
+| LastViewedDate | TO_BE_ADDED |
+| Name | TO_BE_ADDED |
+| name_afr__c | TO_BE_ADDED |
+| name_eng__c | TO_BE_ADDED |
+| OwnerId | TO_BE_ADDED |
+| province_abbreviation__c | TO_BE_ADDED |
+| region__c | TO_BE_ADDED |
+| SystemModstamp | TO_BE_ADDED |
+| unique_ext_id__c | TO_BE_ADDED |
 
