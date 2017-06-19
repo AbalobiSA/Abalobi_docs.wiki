@@ -7,7 +7,7 @@ The following is a list of our projects, the technologies we use, as well as why
 
 ### Overview
 
-Our full system spec is split into the following categories:
+This overview is split into the following categories:
 
 - [Mobile Apps](#mobile-apps)
 - [Web Apps](#web-apps)
@@ -24,7 +24,7 @@ Android devices running android KitKat 4.4.0 and above.
 
 **Please note**:
 
-iOS is not currently supported for mobile apps as we focus on types of devices most likely used by fishers, these devices predominantly being low-cost android smartphones.
+iOS is not currently supported for mobile apps as we focus on types of devices most likely to be used by fishers, these devices predominantly being low-cost android smartphones.
 
 -----
 
@@ -32,18 +32,17 @@ iOS is not currently supported for mobile apps as we focus on types of devices m
 
 **Who is it for?**
 
-Abalobi Fisher is our main launcher app, designed to be used by fishers from various backgrounds.
+Fishers wanting to keep a log of their catch, view stats, and interact with other fishers.
 
 **What can it do?**
 
-Provides a menu to launch suite of various apps providing following features:
+Provides a menu to launch various apps providing the following features:
 
 - Fishing catch log & analytics
 - Communication between fishers
 - Data sharing & export
 - Personal accounting
-- Safety-at-sea system
-- Viewing latest fishing regulations, notices and management meeting outcome
+- Viewing latest fishing regulations, notices and management meeting outcome (to be added)
 - Configurable language options
 
 **Technical Information**
@@ -61,16 +60,19 @@ Tools used:
 
 **Who is it for?**
 
-Abalobi Register is the gateway into the Abalobi system, designed for and used by artisanal fishers.
+- Fishers who want to use the Abalobi Fisher app
+- Abalobi Local Fisher Assistants (someone who assists fishers in getting started with Abalobi)
+- Fishing co-operatives who want to use the Abalobi Co-op app
 
 **What can it do?**
 
-Captures information from fishers, which is then used to register them on the Abalobi Dataserver.
+- Allows fishers to sign up for Abalobi, providing their details.
+- Sends fishers a confirmation SMS with their Abalobi username.
 The following features are provided:
 
-- User registration (fishers, managers, data analysts)
+- User registration (fishers, assistants, co-operatives, data analysts)
 - Co-op registration
-- Terms & Conditions for datasharing with DAFF (Department of Agriculture, Forestry and Fisheries)
+- Terms & Conditions for data-sharing with DAFF (Department of Agriculture, Forestry and Fisheries)
 - Username & Password validation
 - Image uploading
 - Handling of slow / intermittent mobile connections
@@ -90,11 +92,11 @@ Tools used:
 
 **Who is it for?**
 
-Abalobi Fisher Analytics is used by artisanal fishers, as well as managers in fishing communities.
+Fishers and Local Fisher Assistants.
 
 **What can it do?**
 
-Provides various charts and analytics to fishers & managers, which can be used to manage spending, keep track of fishing quotas and provide various other helpful insights.
+Provides various charts and analytics to fishers & assistants, which can be used to manage spending, keep track of fishing quotas and provide various other helpful insights.
 
 The following features are provided:
 
@@ -141,7 +143,7 @@ Tools used:
 
 -----
 
-### Abalobi Monitor Launcher
+### Abalobi Monitor
 
 **Who is it for?**
 
@@ -167,7 +169,7 @@ Tools used:
 
 **Who is it for?**
 
-General consumers, wholesale suppliers of fish
+General public, wholesale suppliers of fish, restaurants
 
 **What can it do?**
 
@@ -229,7 +231,7 @@ Administrators are able to:
 - View information belonging to fishers registered on the Abalobi Dataserver
 - Overview & various diagnostic charts related to system health
 - SMS platform to send messages & alerts to fishers
-- View lists of fishers & managers per community
+- View lists of fishers & local assistants per community
 - View various other information provided for internal use
 
 **Information Provided:**
