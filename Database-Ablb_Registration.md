@@ -51,7 +51,7 @@ In the descriptions below, note that in many cases "fisher" could refer to "moni
 | device_version__c | Registration device info |
 | email_is_my_own__c | E-mail provided is the fisher's own e-mail address (some use e-mail belonging to Local Fisher Assistant) |
 | email__c | Registrant e-mail address |
-| fisher_boat_type__c | REPLACE_ME |
+| fisher_boat_type__c | Type of boat (if any) that fisher uses |
 | fisher_co_op_name__c | Co-op fisher belongs to  |
 | fisher_in_co_op__c | Is fisher a member of a co-op? |
 | fishes_from_boat__c | Fisher usually fishes from a boat? |
