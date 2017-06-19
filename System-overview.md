@@ -32,7 +32,7 @@ iOS is not currently supported for mobile apps as we focus on types of devices m
 
 **Who is it for?**
 
-Fishermen wanting to keep a log of their catch, view stats, and interact with other fishers.
+Fishers wanting to keep a log of their catch, view stats, and interact with other fishers.
 
 **What can it do?**
 
@@ -60,7 +60,7 @@ Tools used:
 
 **Who is it for?**
 
-- Fishermen who want to use the Abalobi Fisher app
+- Fishers who want to use the Abalobi Fisher app
 - Abalobi Local Fisher Assistants (someone who assists fishers in getting started with Abalobi)
 - Fishing co-operatives who want to use the Abalobi Co-op app
 
@@ -92,7 +92,7 @@ Tools used:
 
 **Who is it for?**
 
-Abalobi Fisher Analytics is used by artisanal fishers, as well as Local Fisher Assistants.
+Fishers and Local Fisher Assistants.
 
 **What can it do?**
 
@@ -143,7 +143,7 @@ Tools used:
 
 -----
 
-### Abalobi Monitor Launcher
+### Abalobi Monitor
 
 **Who is it for?**
 
@@ -169,7 +169,7 @@ Tools used:
 
 **Who is it for?**
 
-General consumers, wholesale suppliers of fish
+General public, wholesale suppliers of fish, restaurants
 
 **What can it do?**
 
