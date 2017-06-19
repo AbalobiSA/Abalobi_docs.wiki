@@ -10,7 +10,7 @@ Registration may be for:
 Type is indicated in `usertype__c`.
 In the descriptions below, note that in many cases "fisher" could refer to "monitor"/"assistant"/"manager"
 
-[ <<< Back ](Database-Overview)
+<a class="btn btn-sml" href="Database-Overview"> <<< Back </a>
 
 Below is a list of fields in this table:
 
