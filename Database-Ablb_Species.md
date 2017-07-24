@@ -5,26 +5,31 @@
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| Ablb_sassi_id__c | TO_BE_ADDED |
-| Ablb_Species_Writeup__c | TO_BE_ADDED |
-| classification__c | TO_BE_ADDED |
-| CreatedById | TO_BE_ADDED |
-| CreatedDate | TO_BE_ADDED |
-| Id | TO_BE_ADDED |
-| image_file__c | TO_BE_ADDED |
-| image_url__c | TO_BE_ADDED |
-| IsDeleted | TO_BE_ADDED |
-| LastModifiedById | TO_BE_ADDED |
-| LastModifiedDate | TO_BE_ADDED |
-| LastReferencedDate | TO_BE_ADDED |
-| LastViewedDate | TO_BE_ADDED |
-| Name | TO_BE_ADDED |
-| name_afr__c | TO_BE_ADDED |
-| name_eng__c | TO_BE_ADDED |
-| name_xh__c | TO_BE_ADDED |
-| OwnerId | TO_BE_ADDED |
-| priority_shore__c | TO_BE_ADDED |
-| priority__c | TO_BE_ADDED |
-| region__c | TO_BE_ADDED |
-| SystemModstamp | TO_BE_ADDED |
-| unique_ext_id__c | TO_BE_ADDED |
+| Ablb_sassi_id__c | ID Key of the species in the SASSI species information database |
+| Ablb_Species_Writeup__c | Abalobi description of species displayed in Hook2Cook app |
+| classification__c | Commercial classification. Either Linefish or Other |
+| image_file__c | Name of the image file for this species, used in various apps. Be very careful when modifying this! |
+| image_url__c | Link to hosted image for this species |
+| name_afr__c | Afrikaans local name of species |
+| name_eng__c | English local name of species |
+| name_xh__c | isiXhosa local name of species |
+| priority_shore__c | List priority for shore-based fishing applications. Lower numbers are more important.|
+| priority__c | List priority for boat-based fishing applications. Lower numbers are more important. |
+| region__c | Coastal region groups used to decide when to display certain species. Used mostly in Abalobi Monitor Survey. |
+| unique_ext_id__c | Abalobi unique species ID used across our applications.
+
+### Salesforce Fields
+
+| Field Name | Field Description |
+|:-----------|:------------------|
+| CreatedById | Salesforce Field
+| CreatedDate | Salesforce Field
+| Id | Salesforce Field - Primary Key |
+| IsDeleted | Salesforce Field |
+| LastModifiedById | Salesforce Field |
+| LastModifiedDate | Salesforce Field |
+| LastReferencedDate | Salesforce Field |
+| LastViewedDate | Salesforce Field |
+| Name | Salesforce Field |
+| OwnerId | Salesforce Field |
+| SystemModstamp | Salesforce Field |
