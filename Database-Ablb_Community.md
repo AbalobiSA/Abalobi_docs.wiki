@@ -5,26 +5,29 @@
 
 | Field Name | Field Description |
 |:-----------|:------------------|
-| comments__c | TO_BE_ADDED |
-| CreatedById | TO_BE_ADDED |
-| CreatedDate | TO_BE_ADDED |
-| daff_prefix__c | TO_BE_ADDED |
-| gps_alt_m__c | TO_BE_ADDED |
-| gps_lat__c | TO_BE_ADDED |
-| gps_lon__c | TO_BE_ADDED |
-| Id | TO_BE_ADDED |
-| image_url__c | TO_BE_ADDED |
-| IsDeleted | TO_BE_ADDED |
-| LastModifiedById | TO_BE_ADDED |
-| LastModifiedDate | TO_BE_ADDED |
-| LastReferencedDate | TO_BE_ADDED |
-| LastViewedDate | TO_BE_ADDED |
-| Name | TO_BE_ADDED |
-| name_afr__c | TO_BE_ADDED |
-| name_eng__c | TO_BE_ADDED |
-| OwnerId | TO_BE_ADDED |
-| province_abbreviation__c | TO_BE_ADDED |
-| region__c | TO_BE_ADDED |
-| SystemModstamp | TO_BE_ADDED |
-| unique_ext_id__c | TO_BE_ADDED |
+| comments__c | Comments written by Abalobi Admins for internal use |
+| daff_prefix__c | Community prefix used by DAFF internally |
+| gps_alt_m__c | GPS Altitude |
+| gps_lat__c | GPS Latitude |
+| gps_lon__c | GPS Longitude |
+| image_url__c | URL for photo of this community, if any |
+| name_afr__c | Afrikaans - Name of community |
+| name_eng__c | English - Name of community |
+| province_abbreviation__c | Abbreviation of community province. WC = Western Cape etc |
+| region__c | Coastal regions this community belongs to |
+| unique_ext_id__c | Unique id used as an identifier for this community. Do not modify! |
 
+### Salesforce Fields
+| Field Name | Field Description |
+|:-----------|:------------------|
+| CreatedById | Salesforce Field |
+| CreatedDate | Salesforce Field |
+| Id | Salesforce Field |
+| IsDeleted | Salesforce Field |
+| LastModifiedById | Salesforce Field |
+| LastModifiedDate | Salesforce Field |
+| LastReferencedDate | Salesforce Field |
+| LastViewedDate | Salesforce Field |
+| OwnerId | Salesforce Field |
+| SystemModstamp | Salesforce Field |
+| Name | Salesforce Field |
