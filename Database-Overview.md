@@ -13,9 +13,10 @@ that
 # User info
 | Table Name | Table Description |
 |:---------|:----------|
-| [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each (currently) requiring manual approval before users are created.
-| [User](Database-User) | User information, mostly copied from the relevant Ablb_Registration__c record.
+| [Ablb_Registration__c](Database-Ablb_Registration) | Single registration records, each (currently) requiring manual approval before users are created. |
 | [Ablb_Boat__c](Database-Ablb_Boat) | List of all boats registered with Abalobi via the registration app. A unique id links these to a particular User |
+| [Ablb_User__c](Database-Ablb_User__c) | List of all users registered on the Abalobi System. |
+| [User](Database-User) | **DEPRECATED - See Ablb_User__c** <br /> <br />User information, mostly copied from the relevant Ablb_Registration__c record. |
 
 # Trip Logs
 
