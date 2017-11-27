@@ -1,4 +1,8 @@
-# User Table
+# THIS TABLE HAS BEEN DEPRECATED
+
+Please see [Ablb_User__c](Database-Ablb_User__c) Instead!
+
+<br />
 
 [ <<< Back ](Database-Overview)
 
