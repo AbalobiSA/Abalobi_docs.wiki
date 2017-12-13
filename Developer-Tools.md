@@ -9,3 +9,4 @@ The following is a list of tools used by Abalobi developers.
 ### Editing Tools
 
 - [Webstorm (Jetbrains)](https://www.jetbrains.com/webstorm/)
+- [Visual Studio Code](https://code.visualstudio.com/)
