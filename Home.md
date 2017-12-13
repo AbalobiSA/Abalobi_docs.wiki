@@ -16,6 +16,9 @@ This site houses documentation for the **Abalobi** project - check out [www.abal
 * [Heroku Postgress](https://devcenter.heroku.com/articles/heroku-postgresql)
 * [Registration Process](registration-process)
 
+# For Developers
+* [Developer Tools](Developer-Tools)
+
 ***
 **This wiki is still under construction - pages will be added and links provided as it progresses!**
 ***
