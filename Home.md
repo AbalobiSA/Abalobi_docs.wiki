@@ -19,6 +19,9 @@ This site houses documentation for the **Abalobi** project - check out [www.abal
 # For Developers
 * [Developer Tools](Developer-Tools)
 
+# For Internal Use
+* [Internal documents are housed here](https://github.com/AbalobiSA/internal-docs)
+
 ***
 **This wiki is still under construction - pages will be added and links provided as it progresses!**
 ***
