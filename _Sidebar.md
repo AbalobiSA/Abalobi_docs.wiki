@@ -13,6 +13,7 @@
 
 **Tools & Platforms**
 - [AWS](AWS)
+- [Previous tools](Previously-used-tools-and-platforms)
 
 **Guides & Processes**
 
