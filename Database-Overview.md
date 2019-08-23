@@ -75,6 +75,8 @@ of the open-source scope of the Abalobi project.
 
 # Marketplace Tables
 
+These are tables used by the marketplace part of the system.
+
 | Table Name | Table Description |
 |:---------|:----------|
 | Ablb_Batch_Tags__c | Connects one or more catch tags to a batch of fish |
