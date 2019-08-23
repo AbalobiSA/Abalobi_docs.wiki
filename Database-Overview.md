@@ -26,6 +26,7 @@ that
 | [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each potentially corresponding to multiple Ablb_Fisher_Catch__c records. Has date of trip, community, main fisher etc.
 | Ablb_Gps_Track__c | GPS track corresponding to a trip (where available) |
 | Ablb_Product_Item | Single product item records.  Each item belongs to a product log |
+| Ablb_Product_Log | A container record for one or more product items records (Ablb_Product_Item) that has been submitted|
 
 # Co-operatives info
 
@@ -48,9 +49,11 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 | Ablb_Catch_Method__c | List of possible catch methods that can be used to catch fish. These methods have English and Afrikaans name as well as region it is used in |
 | Ablb_Landing_Site__c | List of sites where fish and other species are landed (offloaded). Each landing site is linked to a specific community (Ablb_Community__c) |
 | Ablb_No_Trip_Reason__c | List of reasons why the fisherman didn't go out to fish |
-| Ablb_User_Type__c | |
+| Ablb_User_Type__c | Defines types of user (e.g. fisher / fisher manager / monitor etc.) |
 | Ablb_Global_Var__c | Serves as a key-value store for variables that should be known globally |
 | Ablb_Monitor_Role__c | |
+| Ablb_Products | Defines what a product is with names, weights as well as a product image |
+| Ablb_User_Roles | Defines roles that can be assigned to a single fisher |
 
 
 # Group data sharing
