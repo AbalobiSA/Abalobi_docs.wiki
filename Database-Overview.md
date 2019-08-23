@@ -25,6 +25,7 @@ that
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
 | [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each potentially corresponding to multiple Ablb_Fisher_Catch__c records. Has date of trip, community, main fisher etc.
 | Ablb_Gps_Track__c | GPS track corresponding to a trip (where available) |
+| Ablb_Product_Item | Single product item records.  Each item belongs to a product log |
 
 # Co-operatives info
 
@@ -43,12 +44,12 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 |:---------|:----------|
 | [Ablb_Community__c](Database-Ablb_Community) | List of all communities where Abalobi is used. Updated manually. Contains GPS co-ordinates and descriptin of community. Each community may have several landing sites |
 | [Ablb_Species__c](Database-Ablb_Species) | List of all species types. Each record contains regions where species is found, as well as a link to an image + other miscellaneous info |
-| Ablb_Bait_Types__c | |
-| Ablb_Catch_Method__c | |
+| Ablb_Bait_Types__c | List of possible baits that can be used to catch fish together with its English and Afrikaans name |
+| Ablb_Catch_Method__c | List of possible catch methods that can be used to catch fish. These methods have English and Afrikaans name as well as region it is used in |
 | Ablb_Landing_Site__c | List of sites where fish and other species are landed (offloaded). Each landing site is linked to a specific community (Ablb_Community__c) |
-| Ablb_No_Trip_Reason__c | |
+| Ablb_No_Trip_Reason__c | List of reasons why the fisherman didn't go out to fish |
 | Ablb_User_Type__c | |
-| Ablb_Global_Var__c | |
+| Ablb_Global_Var__c | Serves as a key-value store for variables that should be known globally |
 | Ablb_Monitor_Role__c | |
 
 
