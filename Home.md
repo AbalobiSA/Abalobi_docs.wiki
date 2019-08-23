@@ -4,6 +4,7 @@ This site houses documentation for the **ABALOBI** project.
 Check out [www.abalobi.org](www.abalobi.org) for background.
 
 
-Please see the Navigation tab for Wiki contents 
+
+Please see the Contents tab on the right for Wiki contents  ==>
 
  
