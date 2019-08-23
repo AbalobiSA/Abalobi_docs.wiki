@@ -10,3 +10,7 @@ The following is a list of tools used by Abalobi developers.
 
 - [Webstorm (Jetbrains)](https://www.jetbrains.com/webstorm/)
 - [Visual Studio Code](https://code.visualstudio.com/)
+
+### Version Control
+
+- [Git](https://git-scm.com/)
