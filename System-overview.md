@@ -72,7 +72,7 @@ The following features are provided:
 
 - User registration (fishers, assistants, co-operatives, data analysts)
 - Co-op registration
-- Terms & Conditions for data-sharing with DAFF (Department of Agriculture, Forestry and Fisheries)
+- Terms & Conditions for data-sharing with DEFF (Department of Environment, Forestry and Fisheries)
 - Username & Password validation
 - Image uploading
 - Handling of slow / intermittent mobile connections
@@ -120,7 +120,7 @@ Tools used:
 
 **Who is it for?**
 
-Shoreline monitors employed by the Department of Agriculture, Forestry and Fisheries (DAFF) of South Africa.
+Shoreline monitors employed by the Department of Environment, Forestry and Fisheries (DEFF) of South Africa.
 
 **What can it do?**
 
@@ -147,7 +147,7 @@ Tools used:
 
 **Who is it for?**
 
-Shoreline monitors employed by the Department of Agriculture, Forestry and Fisheries (DAFF) of South Africa.
+Shoreline monitors employed by the Department of Environment, Forestry and Fisheries (DEFF) of South Africa.
 
 **What can it do?**
 
@@ -196,7 +196,7 @@ Tools used:
 
 **Who is it for?**
 
-Data analysts employed by the Department of Agriculture, Forestry and Fisheries of South Africa.
+Data analysts employed by the Department of Environment, Forestry and Fisheries of South Africa.
 
 **What can it do?**
 
