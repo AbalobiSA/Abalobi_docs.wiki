@@ -4,7 +4,7 @@ The following is a list of tools used by Abalobi developers.
 
 - [Robo3T (MongoDB)](https://robomongo.org/)
 - [Valentina Studio (PostgreSQL)](http://valentina-db.com/)
-- [Salesforce Workbench](https://workbench.developerforce.com)
+- [MySQL Workbench (MySQL)](https://www.mysql.com/products/workbench/)
 
 ### Editing Tools
 
