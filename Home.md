@@ -10,8 +10,7 @@ This site houses documentation for the **Abalobi** project - check out [www.abal
 * [[System overview|System-overview]]
 * [Systems Diagram](https://github.com/AbalobiSA/Abalobi_docs/raw/master/Abalobi%20Systems%20diagram%204.pdf)
 * [Database Overview](Database-Overview)
-* [[SalesForce|SalesForce]] / [[SalesForce1(mobile app)|SalesForce1]]
-* [[ODK|System-overview#opendatakit]]  /  [[ODK2.0|ODK2-Overview]]
+* [[ODK|System-overview#opendatakit]]
 * [Heroku](Heroku)
 * [Heroku Postgress](https://devcenter.heroku.com/articles/heroku-postgresql)
 * [Registration Process](registration-process)
