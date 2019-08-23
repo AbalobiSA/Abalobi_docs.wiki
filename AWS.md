@@ -12,3 +12,5 @@ for Angular apps to be deployed.
 - Elastic Load Balancing - To balance the traffic loads between servers
 - RDS: Aurora - A MySQL instance is set up to handle ABALOBI's non-marketplace
 data (i.e. fisher and monitor data)
+- Lambda - Used to run cron jobs
+- SES - Used for sending all ABALOBI-related e-mails
