@@ -24,7 +24,7 @@ that
 |:---------|:----------|
 | [Ablb_Fisher_Catch__c](Database-Ablb_Fisher_Catch) | Single catch records, each containing a single species. Each catch belongs to a trip record.
 | [Ablb_Fisher_Trip__c](Database-Ablb_Fisher_Trip) | Single trip records, each potentially corresponding to multiple Ablb_Fisher_Catch__c records. Has date of trip, community, main fisher etc.
-| Ablb_Gps_Track__c | GPS track corresponding to a trip (where available) | 
+| Ablb_Gps_Track__c | GPS track corresponding to a trip (where available) |
 
 # Co-operatives info
 
@@ -43,16 +43,16 @@ Many of these tables are used to populate choice-lists in the Fisher Logbook and
 |:---------|:----------|
 | [Ablb_Community__c](Database-Ablb_Community) | List of all communities where Abalobi is used. Updated manually. Contains GPS co-ordinates and descriptin of community. Each community may have several landing sites |
 | [Ablb_Species__c](Database-Ablb_Species) | List of all species types. Each record contains regions where species is found, as well as a link to an image + other miscellaneous info |
-| Ablb_Bait_Types__c | | 
-| Ablb_Catch_Method__c | | 
-| Ablb_Landing_Site__c | List of sites where fish and other species are landed (offloaded). Each landing site is linked to a specific community (Ablb_Community__c) | 
-| Ablb_No_Trip_Reason__c | | 
-| Ablb_User_Type__c | | 
-| Ablb_Global_Var__c | | 
-| Ablb_Monitor_Role__c | | 
+| Ablb_Bait_Types__c | |
+| Ablb_Catch_Method__c | |
+| Ablb_Landing_Site__c | List of sites where fish and other species are landed (offloaded). Each landing site is linked to a specific community (Ablb_Community__c) |
+| Ablb_No_Trip_Reason__c | |
+| Ablb_User_Type__c | |
+| Ablb_Global_Var__c | |
+| Ablb_Monitor_Role__c | |
 
 
-# Group data sharing 
+# Group data sharing
 
 **Note: Currently unused - sharing is managed via SalesForce PublicGroups and sharing rules**
 
@@ -72,3 +72,8 @@ of the open-source scope of the Abalobi project.
 | [Ablb_Monitor_Day__c](Database-Ablb_Monitor_Day__c) | |
 | [Ablb_Monitor_Sample__c](Database-Ablb_Monitor_Sample__c) | |
 | [Ablb_Monitor_Trip__c](Database-Ablb_Monitor_Trip__c) | |
+
+# Marketplace Tables
+
+| Table Name | Table Description |
+| Ablb_Batch_Tags__c | Connects one or more catch tags to a batch of fish |
