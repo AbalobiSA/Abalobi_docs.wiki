@@ -14,3 +14,7 @@ The following is a list of tools used by Abalobi developers.
 ### Version Control
 
 - [Git](https://git-scm.com/)
+
+### Console emulators
+
+- [ConEmu (Windows specific)](https://conemu.github.io/)
