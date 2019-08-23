@@ -2,7 +2,7 @@
 
 # Dataserver
 
-Our backend platform consists of a variety of sub-platforms, each with a unique purpose. Together, they collectively form the Abalobi Dataserver.
+Our backend platform consists of several cloud servers and databases
 
 #### Features
 
@@ -15,18 +15,8 @@ Our backend platform consists of a variety of sub-platforms, each with a unique 
 
 #### Technical Details
 
-- [Salesforce (using free non-profit licences)](SalesForce)
-- [Heroku PostgreSQL (database mirror, web-app hosting platform)](Heroku)
-- [Skyvia (database mirror)](https://skyvia.com/)
 - [Nodejs REST-API & Server - Sails.js](http://sailsjs.com/)
-- [MessageG8 SMS API as a service](http://www.messagegate.mobi/)
 
------
 
-# Open Source Tools
 
-- [OpenFn](https://www.openfn.org)
-- [ODK Collect (Android app)](https://github.com/opendatakit/collect)
-- [ODK Aggregate (JSP Server app for handling ODK submissions)](https://opendatakit.org/use/aggregate/)
-- Android apps build in Ionic v1 framework with AngularJS
 
