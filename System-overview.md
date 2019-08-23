@@ -173,7 +173,7 @@ General public, wholesale suppliers of fish, restaurants
 
 **What can it do?**
 
-Fishers are able to tag their catches with scanned QR codes. When a code is scanned by a consumer / supplier, they will be linked to a website providing information about the catch the QR tag is attached to. Consumers and Suppliers are also able to tip / pay for the catch via SnapScan, sending the funds directly to the fisher.
+Fishers are able to tag their catches with scanned QR codes. When a code is scanned by a consumer / supplier, they will be linked to a website providing information about the catch the QR tag is attached to.
 
 **Information Provided:**
 
