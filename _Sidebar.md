@@ -9,5 +9,5 @@
 
 **Guides & Processes**
 
-** For Developers **
+**For Developers**
 * [Developer Tools](Developer-Tools)
