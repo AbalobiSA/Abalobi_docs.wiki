@@ -4,7 +4,7 @@ We currently make use of the following AWS services:
 - EC2 - run most of our servers and one site (HookToCook)
 - Cognito - User management is provided by Cognito. It handles the management
 part as well as providing services for authentication of users. Users can
-login using the system and are then provided token that can be used to access
+login using the system and are then provided a token that can be used to access
 secured resources.
 - Website hosting - This is currently achieved with S3 bucket hosting. S3 allows
 for Angular apps to be deployed.
