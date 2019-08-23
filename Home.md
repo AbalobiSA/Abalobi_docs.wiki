@@ -7,13 +7,6 @@ This site houses documentation for the **ABALOBI** project - check out [www.abal
 
 # Contents
 
-* [[System overview|System-overview]]
-* [Systems Diagram](https://github.com/AbalobiSA/Abalobi_docs/raw/master/Abalobi%20Systems%20diagram%204.pdf)
-* [Database Overview](Database-Overview)
-* [[ODK|System-overview#opendatakit]]
+* Please see the Navigation tab for Wiki contents 
 
-# For Developers
-* [Developer Tools](Developer-Tools)
-
-# For Internal Use
-* [Internal documents are housed here](https://github.com/AbalobiSA/internal-docs)
+ 
