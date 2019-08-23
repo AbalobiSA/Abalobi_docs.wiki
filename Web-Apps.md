@@ -4,16 +4,19 @@
 
 **Who is it for?**
 
-General public, wholesale suppliers of fish, restaurants
+Currently: Restaurants and chefs, wholesale suppliers of fish
+In the near future: general public
 
 **What can it do?**
 
-Fishers are able to tag their catches with scanned QR codes. When a code is scanned by a consumer / supplier, they will be linked to a website providing information about the catch the QR tag is attached to.
+Fishers are able to tag their catches with scanned QR codes 
+Buyers are daily given access to the Catch of the Day and can place orders
+When a QR code is scanned by a consumer / supplier / patron, they will be linked to a website providing information on who/where/how their fish was sourced. 
 
 **Information Provided:**
 
-- Fisher name, details
-- Approximate Location of catch
+- Fisher name, bio, quotes
+- Community where catch was landed
 - Length of trip
 - Boat type used (if available)
 - Species information
@@ -22,41 +25,20 @@ Fishers are able to tag their catches with scanned QR codes. When a code is scan
 
 Tools used:
 
-- Angular 2 by Google
+- Angular 2 
 - SailsJS API
 
 -----
 
-### Abalobi Monitor Analytics
+
+
+### Abalobi Admin Panel
 
 **Who is it for?**
 
-Data analysts employed by the Department of Environment, Forestry and Fisheries of South Africa.
-
-**What can it do?**
-
-Analysts are able to view charted information collected by shoreline & coastal monitors via Abalobi Monitor Survey.
-
-**Information Provided:**
-
-- Catch volume information by Region / Species
-
-**Technical Information**
-
-Tools used:
-
-- Ionic Framework v1
-- AngularJS by Google
-
------
-
-
-
-### Abalobi Administrative Dashboard
-
-**Who is it for?**
-
-Internal analysts & administrators of the Abalobi Project.
+ABALOBI Staff
+Organisations running projects using the ABALOBI platform
+System Administrators
 
 **What can it do?**
 
