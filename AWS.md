@@ -1,0 +1,6 @@
+Since Jan 2019 ABALOBI has migrated it's systems to AWS. 
+
+We currently make use of the following AWS services:
+- EC2 - run most of our servers and one site (HookToCook)
+- Cognito - ...
+- ...
