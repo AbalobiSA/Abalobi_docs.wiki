@@ -1,34 +1,79 @@
 # Contents:
-- [Basic_Details](basic_details)
-- [Advanced_Details](advanced_details)
+- [AyGuests](#ayguests)
+- [MyGuests](#myguests)
+- [example](#example)
+- [example_new](#example_new)
+- [myGuests](#myguests)
+- [users](#users)
 
 # Tables:
 
-## Basic_Details
-Stores basic details of a vessel
+## AyGuests
+
 
 | column_name | column_type | column_default | column_comment|
 |:-----------|:-----------|:-----------|:-----------|
-| callsign | varchar(80) | NULL | |
-| CreatedDate | timestamp | CURRENT_TIMESTAMP | |
-| FID | varchar(40) | NULL | |
-| imo | int(10) unsigned | NULL | |
-| LastModifiedDate | timestamp | CURRENT_TIMESTAMP | |
-| mmsi | int(10) unsigned | NULL | Unique international identifier for the tracking device ,  used for AIS devices|
-| vessel_name | varchar(80) | NULL | |
+| email | varchar(50) | null |  |
+| firstname | varchar(30) | null |  |
+| id | int(6) unsigned | null |  |
+| lastname | varchar(30) | null |  |
+| reg_date | timestamp | CURRENT_TIMESTAMP |  |
 
 
 
-## Advanced_Details
-Stores more advanced details
+## MyGuests
+
+
 
 | column_name | column_type | column_default | column_comment|
 |:-----------|:-----------|:-----------|:-----------|
-| flag_country | varchar(80) | NULL | |
-| flag_code | int(10) unsigned | NULL | |
-| from_longitude | float(10 , 8) | NULL | |
-| from_latitude | float(10 , 8) | NULL | |
-| length | int(10) unsigned | NULL | |
-| vessel_class | char(2) | NULL | |
-| vessel_type | varchar(40) | NULL | |
-| width | int(10) unsigned | NULL | |
+| email | varchar(50) | null |  |
+| firstname | varchar(30) | null |  |
+| id | int(6) unsigned | null |  |
+| lastname | varchar(30) | null |  |
+| reg_date | timestamp | CURRENT_TIMESTAMP |  |
+
+
+## example
+This is a comment about tables
+
+
+| column_name | column_type | column_default | column_comment|
+|:-----------|:-----------|:-----------|:-----------|
+| another_column | varchar(30) | null |  |
+| example_column | varchar(30) | null |  |
+
+
+## example_new
+example table
+
+
+| column_name | column_type | column_default | column_comment|
+|:-----------|:-----------|:-----------|:-----------|
+| field1 | char(3) | null | first field |
+
+
+## myGuests
+
+
+
+| column_name | column_type | column_default | column_comment|
+|:-----------|:-----------|:-----------|:-----------|
+| email | varchar(50) | null |  |
+| firstname | varchar(30) | null |  |
+| id | int(6) unsigned | null |  |
+| lastname | varchar(30) | null |  |
+| reg_date | timestamp | CURRENT_TIMESTAMP |  |
+
+
+## users
+
+
+
+| column_name | column_type | column_default | column_comment|
+|:-----------|:-----------|:-----------|:-----------|
+| email | varchar(255) | null |  |
+| id | bigint(20) | null |  |
+| name | varchar(255) | null |  |
+
+
