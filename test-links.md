@@ -8,7 +8,7 @@
 Stores basic details of a vessel
 
 | column_name | column_type | column_default | column_comment|
-|:-----------|
+|:-----------|:-----------|:-----------|:-----------|
 | callsign | varchar(80) | NULL | |
 | CreatedDate | timestamp | CURRENT_TIMESTAMP | |
 | FID | varchar(40) | NULL | |
@@ -23,7 +23,7 @@ Stores basic details of a vessel
 Stores more advanced details
 
 | column_name | column_type | column_default | column_comment|
-|:-----------|
+|:-----------|:-----------|:-----------|:-----------|
 | flag_country | varchar(80) | NULL | |
 | flag_code | int(10) unsigned | NULL | |
 | from_longitude | float(10 , 8) | NULL | |
