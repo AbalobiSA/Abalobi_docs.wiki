@@ -10,7 +10,7 @@ and how best to use them.
 that
 [here](Database-FullTableList).
 
-# Note to developers - please see [Table and field descriptions](table-and-field-descriptions) section below
+# Note to developers - please see [Table and field descriptions](#table-and-field-descriptions) section below
 
 
 # Tables overview
