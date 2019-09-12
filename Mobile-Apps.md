@@ -1,31 +1,23 @@
 # Mobile Apps
 
-**Supported devices**:
-
-Android devices running android KitKat 4.4.0 and above.
-
-**Please note**:
-
-iOS is not currently supported for mobile apps as we focus on types of devices most likely to be used by fishers, these devices predominantly being low-cost android smartphones.
-
 -----
 
-### Abalobi Fisher
+### ABALOBI Fisher
 
 **Who is it for?**
 
-Fishers wanting to keep a log of their catch, view stats, and interact with other fishers.
+Fishers wanting to keep a log of their catch, view stats, and supply fish via the ABALOBI Marketplace.
 
 **What can it do?**
 
 Provides a menu to launch various apps providing the following features:
 
-- Fishing catch log & analytics
-- Communication between fishers
-- Data sharing & export
-- Personal accounting
-- Viewing latest fishing regulations, notices and management meeting outcome (to be added)
-- Configurable language options
+- Fishing catch log - Trip details, costs and species info
+- Analytics - view various charts and tables of data, which can be used to manage spending, keep track of fishing quotas and provide various other helpful insights.
+  - View income/expenditure
+  - View recent trip data
+- View profile info
+- Request help with the app
 
 **Technical Information**
 
@@ -34,87 +26,69 @@ Tools used:
 - Ionic Framework with AngularJS
 - Telegram
 - ODK Collect (from the OpenDataKit Project)
-- Abalobi Fisher Analytics
+- ABALOBI Fisher Analytics
+
+Platforms:
+- Android KitKat 4.4.0 and above.
+
+iOS is not currently supported (although we will in future)- we currently focus on types of devices most likely to be used by fishers, these devices predominantly being low-cost Android smartphones.
 
 -----
 
-### Abalobi Register
+### ABALOBI Marketplace
+
+*(Available for both Android and iOS)*
 
 **Who is it for?**
 
-- Fishers who want to use the Abalobi Fisher app
-- Abalobi Local Fisher Assistants (someone who assists fishers in getting started with Abalobi)
-- Fishing co-operatives who want to use the Abalobi Co-op app
+- Currently: Restaurants and chefs, wholesale suppliers of fish
+- In the near future: general public
 
 **What can it do?**
 
-- Allows fishers to sign up for Abalobi, providing their details.
-- Sends fishers a confirmation SMS with their Abalobi username.
-The following features are provided:
+Chefs/Restaurants can:
+- Receive notifications when fresh seafood is available
+- Order available seafood from the Catch-of-the-Day
+- Pay for orders with Credit Card or instant-EFT
+- View pricelists
+- View Marketplace sales history
 
-- User registration (fishers, assistants, co-operatives, data analysts)
-- Co-op registration
-- Terms & Conditions for data-sharing with DEFF (Department of Environment, Forestry and Fisheries)
-- Username & Password validation
-- Image uploading
-- Handling of slow / intermittent mobile connections
-- Supports various language configurations
+Fisher collectives can:
+- Add seafood caught/harvested to an "incoming batch" for ABALOBI Marketplace
 
+ABALOBI logistics/operations staff can:
+- Verify seafood provided (triggering approval for fisher payments)
+- Manage batches of Seafood
 
 
 **Technical Information**
 
-Tools used:
 
-- Ionic Framework with AngularJS
+Tools used:
+- Ionic Framework with Angular 2
+
 
 -----
 
-### Abalobi Fisher Analytics
+
+### ABALOBI Monitor Survey
 
 **Who is it for?**
 
-Fishers and Local Fisher Assistants.
+- Any organisation wishing to monitor the catch landed by small-scale fishers
+- Harbour or shoreline fisheries monitors employed by the Department of Environment, Forestry and Fisheries (DEFF) of South Africa.
 
 **What can it do?**
 
-Provides various charts and analytics to fishers & assistants, which can be used to manage spending, keep track of fishing quotas and provide various other helpful insights.
-
-The following features are provided:
-
-- View income/expenditure per fisher
-- View recent trip data
-- Secure sign-in supporting multiple users
-- View catch volumes over time / per community / species
-
-
-
-**Technical Information**
-
-Tools used:
-
-- Ionic Framework with AngularJS
-- d3 JavaScript charting library
-
------
-
-### Abalobi Monitor Survey
-
-**Who is it for?**
-
-Shoreline monitors employed by the Department of Environment, Forestry and Fisheries (DEFF) of South Africa.
-
-**What can it do?**
-
-Allows shoreline monitors to record incoming catches easily and submit to a central database.
+Allows monitors to easily record landed catches, and submit to a central database.
 
 The following features are provided:
 
 - Built-in list of species with images, easily searchable
+- Built-in list of ABALOBI-registered fishers, easily searchable
 - Record multiple boats simultaneously
 - Record weather types, other on-site information
-- Save survey data to files for easy recovery
-
+- Record scientific sample data for each species
 
 
 **Technical Information**
@@ -124,21 +98,3 @@ Tools used:
 - Ionic Framework with AngularJS
 
 -----
-
-### Abalobi Monitor
-
-**Who is it for?**
-
-Shoreline monitors employed by the Department of Environment, Forestry and Fisheries (DEFF) of South Africa.
-
-**What can it do?**
-
-Provides a menu to launch suite of various apps geared towards shoreline monitoring and catch survey.
-
-**Technical Information**
-
-Tools used:
-
-- Ionic Framework with AngularJS
-
-

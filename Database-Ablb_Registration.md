@@ -65,7 +65,7 @@ In the descriptions below, note that in many cases "fisher" could refer to "moni
 | has_license_recreational__c | Does this fisher have a recreational permit?  |
 | home_community_custom__c | Community where fisher resides - entered manually |
 | home_community__c | Community where fisher resides - selected from a list (matches either the key or English text of a record in Ablb_Community__c) |
-| Id | Salesforce Field - unique ID |
+| Id | Unique record ID |
 | id_number__c | Fisher South African ID number |
 | IsDeleted | Salesforce Field |
 | licence_com_other_number__c | Permit Number: Other commercial permit |

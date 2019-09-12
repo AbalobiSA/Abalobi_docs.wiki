@@ -1,65 +1,105 @@
 # Web Apps
 
-### Abalobi Hook to Cook
+### Hook to Cook
 
 **Who is it for?**
-
-Currently: Restaurants and chefs, wholesale suppliers of fish
-In the near future: general public
+Patrons in restaurants
 
 **What can it do?**
 
-Fishers are able to tag their catches with scanned QR codes 
-Buyers are daily given access to the Catch of the Day and can place orders
-When a QR code is scanned by a consumer / supplier / patron, they will be linked to a website providing information on who/where/how their fish was sourced. 
+Patrons can view the story behind their seafood:
+
+- Fishers tag their catches with QR codes
+- Restaurants and chefs receive a batch QR code with each order, linked to the QR codes of the fishers who supplied their seafood
+- The batch QRs are made available to patrons eating the seafood
+- When a QR code is scanned by a patron (or chef), they can view information on who/where/how their seafood was sourced.
 
 **Information Provided:**
 
 - Fisher name, bio, quotes
 - Community where catch was landed
+- Species information
 - Length of trip
 - Boat type used (if available)
-- Species information
 
 **Technical Information**
 
 Tools used:
 
-- Angular 2 
+- Angular 2
 - SailsJS API
 
 -----
 
 
 
-### Abalobi Admin Panel
+### ABALOBI Admin Panel
 
 **Who is it for?**
 
-ABALOBI Staff
-Organisations running projects using the ABALOBI platform
-System Administrators
+- ABALOBI Staff
+- Organisations running projects using the ABALOBI platform
+- System Administrators
 
 **What can it do?**
 
-Administrators are able to:
+- Manage Fisher data
+  - View & process pending registrations
+  - View and edit profile info
+  - View trip log data
+  - Bulk-SMS platform to send messages & alerts to fishers    
 
-- View & process pending registrations
-- View information belonging to fishers registered on the Abalobi Dataserver
+
+- Manage Marketplace data
+ - View & process pending registrations
+ - View and edit user profiles, including Hook To Cook bio and images
+ - View user order history
+ - View listings
+ - Merge listings
+ - Process orders
+ - Process payments to fishers
+
+
+- Manage lists
+  - Communities
+  - Species / Products
+
+  - Analytics - access in-depth BI views and stats
+- Submit support tickets
 - Overview & various diagnostic charts related to system health
-- SMS platform to send messages & alerts to fishers
-- View lists of fishers & local assistants per community
 - View various other information provided for internal use
-
-**Information Provided:**
-
-- Catch volume information by Region / Species
+- Role-based access for security
 
 **Technical Information**
 
 Tools used:
 
-- Angular 2 by Google
+- Angular 2
 - SailsJS API
-- MessageG8 SMS API as a service
+- Clickatell SMS API
+- AWS Cognito for securing logins
 
+---
+
+### ABALOBI Register
+
+**Who is it for?**
+
+- Fishers who want to use the ABALOBI Fisher app
+- ABALOBI Local Fisher Assistants (someone who assists fishers in getting started with ABALOBI)
+- Restaurants or chefs who want to buy fish through the ABALOBI Marketplace
+
+**What can it do?**
+
+Fishers:
+- Allows fishers to sign up to use the ABALOBI Fisher app.
+- Sends fishers a confirmation SMS with their ABALOBI username.
+
+Restaurants and chefs:
+- Allows registration for buying seafood via the ABALOBI Marketplace app
+- Capturing of company info, notification e-mails
+
+**Technical Information**
+
+Tools used:
+- Ionic Framework with Angular2 

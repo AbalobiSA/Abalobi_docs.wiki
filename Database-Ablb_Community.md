@@ -6,16 +6,17 @@
 | Field Name | Field Description |
 |:-----------|:------------------|
 | comments__c | Comments written by Abalobi Admins for internal use |
-| daff_prefix__c | Community prefix used by DAFF internally |
+| daff_prefix__c | (Not used yet) Community prefix used by DAFF (now DEFF) |
 | gps_alt_m__c | GPS Altitude |
-| gps_lat__c | GPS Latitude |
-| gps_lon__c | GPS Longitude |
-| image_url__c | URL for photo of this community, if any |
-| name_afr__c | Afrikaans - Name of community |
-| name_eng__c | English - Name of community |
-| province_abbreviation__c | Abbreviation of community province. WC = Western Cape etc |
-| region__c | Coastal regions this community belongs to |
-| unique_ext_id__c | Unique id used as an identifier for this community. Do not modify! |
+| gps_lat__c | GPS Latitude - used for HookToCook page |
+| gps_lon__c | GPS Longitude - used for HookToCook page |
+| image_url__c | URL for photo of this community - used for HookToCook page |
+| name_afr__c | Name of community in Afrikaans |
+| name_eng__c | Name of community in English |
+| province_abbreviation__c | Abbreviation of community province. WC = Western Cape etc. NAM=Namibia, SEY=Seychelles |
+| region__c | Species region where the community is located. Used in apps to filter species displayed in lists. See corresponding column on Ablb_Species__c. |
+| unique_ext_id__c | Unique ABALOBI id for this community. Do not modify! |
+| isSupportedCommunity | Indicates whether this community is actively engaged and supported by ABALOBI staff. Used to decide what text message to send new users who register for this community.
 
 ### Salesforce Fields
 | Field Name | Field Description |
