@@ -4,7 +4,7 @@
 
 # Apps:
 - [ABALOBI Fisher](#abalobi-fisher)
-- [ABALOBI Register](#abalobi-register)
+- [ABALOBI Marketplace](#abalobi-marketplace)
 - [ABALOBI Monitor](#abalobi-monitor)
 
 -----
