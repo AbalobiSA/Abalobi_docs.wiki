@@ -3,13 +3,14 @@
 -----
 
 # Apps:
-- [Abalobi Fisher](#abalobi-fisher)
-- [Abalobi Register](#abalobi-register)
+- [ABALOBI Fisher](#abalobi-fisher)
+- [ABALOBI Register](#abalobi-register)
+- [ABALOBI Monitor](#abalobi-monitor)
 
 -----
 
 
-### Abalobi Fisher
+### ABALOBI Fisher
 
 **Who is it for?**
 
@@ -30,10 +31,8 @@ Provides a menu to launch various apps providing the following features:
 
 Tools used:
 
-- Ionic Framework with AngularJS
-- Telegram
-- ODK Collect (from the OpenDataKit Project)
-- ABALOBI Fisher Analytics
+- Ionic Framework with Angular2+
+- PowerBI (fr advanced Analytics)
 
 Platforms:
 - Android KitKat 4.4.0 and above.
@@ -78,7 +77,7 @@ Tools used:
 -----
 
 
-### ABALOBI Monitor Survey
+### ABALOBI Monitor
 
 **Who is it for?**
 
