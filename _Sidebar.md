@@ -9,7 +9,7 @@
 - [Dataserver](Dataserver)
 - [Analytics / BI](Analytics---Business-Intelligence)
 - [Database Overview](Database-Overview)
-- [Security/Authentication](Security---Auth)
+- [Security/Authentication](Security-and-Authentication)
 
 
 **Tools & Platforms**
