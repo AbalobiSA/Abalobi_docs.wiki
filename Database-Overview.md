@@ -4,9 +4,9 @@ The Abalobi production database uses a number of linked tables.
 
 This page is a summary of the most important tables.
 
-## A full list of all tables and field details can be found [here](Database-Table-Details).
-
 **Note to developers:**
+A full list of all tables and field details can be found on the private wiki (see link in sidebar).
+
 The MySQL database table and field descriptions have been put into the `column_comment` / `column_comment` fields in MySQL.
 This allows us to script creation of our Table documentation, sparing us from manually updating these wiki pages regularly.
 
