@@ -1,7 +1,7 @@
 # Welcome to the ABALOBI wiki!
 
 This site houses documentation for the **ABALOBI** project.
-Check out [www.abalobi.org](www.abalobi.org) for background.
+Check out [www.abalobi.org](http://www.abalobi.org) for background.
 
 
 
